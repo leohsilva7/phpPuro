@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Envie a Nota</title>
+</head>
+<body>
+<form action="feedbacks.php" method="post">
+    <div class="name-wrapper">
+        <label for="name-id">Nome</label>
+        <input type="text" name="name" id="name-id" required>
+    </div>
+    <div class="grade-wrapper">
+        <label for="grade-id">Notas</label>
+        <input type="number" name="grade" id="grade-id" required max="5" min="1">
+    </div>
+    <div class="comments-wrapper">
+        <label for="comment-id">Comentário</label>
+        <input type="text" name="comment" id="comment-id" required>
+    </div>
+    <button type="submit">Enviar</button>
+</form>
+</body>
+</html>
