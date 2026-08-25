@@ -18,7 +18,6 @@ $porCategoria = array_reduce($fileArray, function ($acumulador, $venda) {
 
     return $acumulador;
 }, []);
-
 $maiorValorCentavos = max($porCategoria);
 $categoriaMaisLucrativa = array_search($maiorValorCentavos, $porCategoria);
 

@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<noticias>
+    <noticia id="1">
+        <categoria>Tecnologia</categoria>
+        <titulo>Inteligência Artificial revoluciona o mercado de desenvolvimento de software</titulo>
+        <descricao>Novas ferramentas baseadas em IA generativa prometem aumentar a produtividade dos desenvolvedores em
+            até 40%, automatizando tarefas repetitivas e testes de código.
+        </descricao>
+        <autor>Ana Souza</autor>
+        <data>2026-08-25</data>
+    </noticia>
+
+    <noticia id="2">
+        <categoria>Economia</categoria>
+        <titulo>Bolsa de Valores fecha em alta impulsionada pelo setor de energia</titulo>
+        <descricao>As ações das principais empresas do setor energético registraram ganhos expressivos nesta
+            terça-feira, refletindo novas diretrizes para o mercado sustentável.
+        </descricao>
+        <autor>Carlos Eduardo</autor>
+        <data>2026-08-25</data>
+    </noticia>
+
+    <noticia id="3">
+        <categoria>Ciência e Meio Ambiente</categoria>
+        <titulo>Cientistas descobrem nova espécie de planta na Floresta Amazônica</titulo>
+        <descricao>Pesquisadores anunciaram a catalogação de uma espécie vegetal com propriedades medicinais inéditas,
+            encontrada em uma área remota da Amazônia.
+        </descricao>
+        <autor>Mariana Lima</autor>
+        <data>2026-08-24</data>
+    </noticia>
+
+    <noticia id="4">
+        <categoria>Esportes</categoria>
+        <titulo>Seleção brasileira conquista ouro histórico no mundial de natação</titulo>
+        <descricao>Com uma virada espetacular nos últimos metros, a equipe de revezamento medley garantiu a primeira
+            colocação no campeonato mundial realizado em Tóquio.
+        </descricao>
+        <autor>Lucas Mendes</autor>
+        <data>2026-08-24</data>
+    </noticia>
+
+    <noticia id="5">
+        <categoria>Saúde</categoria>
+        <titulo>Novo estudo aponta benefícios do sono regular para a saúde cardiovascular</titulo>
+        <descricao>Pesquisa realizada ao longo de cinco anos comprova que manter uma rotina de 7 a 8 horas de sono reduz
+            significativamente o risco de infartos.
+        </descricao>
+        <autor>Dra. Beatriz Rocha</autor>
+        <data>2026-08-23</data>
+    </noticia>
+
+    <noticia id="6">
+        <categoria>Cultura</categoria>
+        <titulo>Festival de Cinema Independente premia produções latino-americanas</titulo>
+        <descricao>O evento anual destacou o cinema autoral da região, premiando longas-metragens que abordam questões
+            sociais contemporâneas com forte apelo visual.
+        </descricao>
+        <autor>Rafael Costa</autor>
+        <data>2026-08-22</data>
+    </noticia>
+
+    <noticia id="7">
+        <categoria>Educação</categoria>
+        <titulo>Universidades públicas ampliam oferta de vagas em cursos de extensão tecnológica</titulo>
+        <descricao>Iniciativa visa capacitar estudantes e profissionais para a nova demanda da indústria 4.0, com foco
+            em robótica, ciência de dados e segurança da informação.
+        </descricao>
+        <autor>Juliana Freitas</autor>
+        <data>2026-08-22</data>
+    </noticia>
+
+    <noticia id="8">
+        <categoria>Inovação</categoria>
+        <titulo>Cidades inteligentes adotam semáforos integrados por IoT para reduzir trânsito</titulo>
+        <descricao>Sensores conectados em tempo real ajustam os tempos dos semáforos com base no fluxo de veículos,
+            diminuindo congestionamentos em vias urbanas principais.
+        </descricao>
+        <autor>Marcos Vinícius</autor>
+        <data>2026-08-21</data>
+    </noticia>
+
+    <noticia id="9">
+        <categoria>Turismo</categoria>
+        <titulo>Destinos sustentáveis ganham preferência entre viajantes na temporada</titulo>
+        <descricao>O turismo ecológico e de base comunitária registra alta de 30% na procura, com foco em viagens que
+            preservam a natureza e valorizam as comunidades locais.
+        </descricao>
+        <autor>Camila Dias</autor>
+        <data>2026-08-20</data>
+    </noticia>
+
+    <noticia id="10">
+        <categoria>Gastronomia</categoria>
+        <titulo>Culinária brasileira é destaque em guia internacional de alta gastronomia</titulo>
+        <descricao>Restaurantes tradicionais e contemporâneos de São Paulo e Rio de Janeiro foram reconhecidos por
+            reinterpretar ingredientes típicos com técnicas modernas.
+        </descricao>
+        <autor>Felipe Azevedo</autor>
+        <data>2026-08-19</data>
+    </noticia>
+</noticias>

@@ -1,0 +1,182 @@
+[
+  {
+    "id_venda": 1,
+    "data": "2026-08-01",
+    "cliente": "Ana Silva",
+    "produto": "Smartphone XYZ",
+    "quantidade": 1,
+    "valor_unitario": 1500.00,
+    "categoria": "Eletrônicos"
+  },
+  {
+    "id_venda": 2,
+    "data": "2026-08-02",
+    "cliente": "Bruno Souza",
+    "produto": "Notebook Pro",
+    "quantidade": 1,
+    "valor_unitario": 4500.00,
+    "categoria": "Informática"
+  },
+  {
+    "id_venda": 3,
+    "data": "2026-08-03",
+    "cliente": "Carla Mendes",
+    "produto": "Fone de Ouvido Bluetooth",
+    "quantidade": 2,
+    "valor_unitario": 200.00,
+    "categoria": "Acessórios"
+  },
+  {
+    "id_venda": 4,
+    "data": "2026-08-05",
+    "cliente": "Diego Costa",
+    "produto": "Cadeira Gamer",
+    "quantidade": 1,
+    "valor_unitario": 1200.00,
+    "categoria": "Móveis"
+  },
+  {
+    "id_venda": 5,
+    "data": "2026-08-06",
+    "cliente": "Elena Rocha",
+    "produto": "Mouse Sem Fio",
+    "quantidade": 3,
+    "valor_unitario": 80.00,
+    "categoria": "Acessórios"
+  },
+  {
+    "id_venda": 6,
+    "data": "2026-08-08",
+    "cliente": "Felipe Lima",
+    "produto": "Teclado Mecânico",
+    "quantidade": 1,
+    "valor_unitario": 350.00,
+    "categoria": "Acessórios"
+  },
+  {
+    "id_venda": 7,
+    "data": "2026-08-10",
+    "cliente": "Gabriela Dias",
+    "produto": "Monitor 27 Polegadas",
+    "quantidade": 1,
+    "valor_unitario": 1400.00,
+    "categoria": "Informática"
+  },
+  {
+    "id_venda": 8,
+    "data": "2026-08-11",
+    "cliente": "Heitor Martins",
+    "produto": "Mesa para Escritório",
+    "quantidade": 1,
+    "valor_unitario": 600.00,
+    "categoria": "Móveis"
+  },
+  {
+    "id_venda": 9,
+    "data": "2026-08-12",
+    "cliente": "Isabela Alves",
+    "produto": "Smartwatch",
+    "quantidade": 2,
+    "valor_unitario": 450.00,
+    "categoria": "Eletrônicos"
+  },
+  {
+    "id_venda": 10,
+    "data": "2026-08-14",
+    "cliente": "João Pedro",
+    "produto": "Caixa de Som Portátil",
+    "quantidade": 1,
+    "valor_unitario": 300.00,
+    "categoria": "Eletrônicos"
+  },
+  {
+    "id_venda": 11,
+    "data": "2026-08-15",
+    "cliente": "Larissa Ribeiro",
+    "produto": "Impressora Multifuncional",
+    "quantidade": 1,
+    "valor_unitario": 850.00,
+    "categoria": "Informática"
+  },
+  {
+    "id_venda": 12,
+    "data": "2026-08-16",
+    "cliente": "Marcos Vinicius",
+    "produto": "Tablet 10 Polegadas",
+    "quantidade": 1,
+    "valor_unitario": 1100.00,
+    "categoria": "Eletrônicos"
+  },
+  {
+    "id_venda": 13,
+    "data": "2026-08-18",
+    "cliente": "Natália Correia",
+    "produto": "Webcam Full HD",
+    "quantidade": 2,
+    "valor_unitario": 250.00,
+    "categoria": "Acessórios"
+  },
+  {
+    "id_venda": 14,
+    "data": "2026-08-19",
+    "cliente": "Otávio Ramos",
+    "produto": "Roteador Wi-Fi 6",
+    "quantidade": 1,
+    "valor_unitario": 500.00,
+    "categoria": "Informática"
+  },
+  {
+    "id_venda": 15,
+    "data": "2026-08-20",
+    "cliente": "Patrícia Farias",
+    "produto": "HD Externo 1TB",
+    "quantidade": 1,
+    "valor_unitario": 400.00,
+    "categoria": "Informática"
+  },
+  {
+    "id_venda": 16,
+    "data": "2026-08-21",
+    "cliente": "Renato Teles",
+    "produto": "Pen Drive 64GB",
+    "quantidade": 4,
+    "valor_unitario": 50.00,
+    "categoria": "Acessórios"
+  },
+  {
+    "id_venda": 17,
+    "data": "2026-08-22",
+    "cliente": "Sabrina Melo",
+    "produto": "Luminária de Mesa LED",
+    "quantidade": 2,
+    "valor_unitario": 120.00,
+    "categoria": "Móveis"
+  },
+  {
+    "id_venda": 18,
+    "data": "2026-08-23",
+    "cliente": "Thiago Borges",
+    "produto": "Console de Videogame",
+    "quantidade": 1,
+    "valor_unitario": 3500.00,
+    "categoria": "Eletrônicos"
+  },
+  {
+    "id_venda": 19,
+    "data": "2026-08-24",
+    "cliente": "Vanessa Lima",
+    "produto": "Suporte para Notebook",
+    "quantidade": 1,
+    "valor_unitario": 90.00,
+    "categoria": "Acessórios"
+  },
+  {
+    "id_venda": 20,
+    "data": "2026-08-25",
+    "cliente": "Wagner Santos",
+    "produto": "Cabo HDMI 2M",
+    "quantidade": 3,
+    "valor_unitario": 40.00,
+    "categoria": "Acessórios"
+  }
+]
