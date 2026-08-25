@@ -10,7 +10,7 @@ if ($formatLowerCase !== 'json' && $formatLowerCase !== 'csv') {
     echo json_encode([
         'error' => 'Formato Invalido'
     ], JSON_PRETTY_PRINT);
-    return;
+    exit;
 }
 $jsonContent = file_get_contents('vendas.json');
 $vendasArray = json_decode($jsonContent, true);
@@ -29,7 +29,7 @@ if ($formatLowerCase === 'json') {
     header('Content-Type: application/json; charset=utf-8');
     http_response_code(200);
     echo json_encode($filteredVendas, JSON_PRETTY_PRINT);
-    return;
+    exit;
 }
 if ($formatLowerCase === 'csv') {
     header('Content-Type: text/csv; charset=utf-8');

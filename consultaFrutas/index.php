@@ -31,5 +31,5 @@ if ($_SERVER['REQUEST_METHOD'] === 'GET') {
         }
     }
     echo json_encode($frutasFiltradas, JSON_PRETTY_PRINT);
-    return;
+    exit;
 }

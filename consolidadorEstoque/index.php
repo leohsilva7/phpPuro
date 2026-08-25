@@ -65,3 +65,4 @@ foreach ($combinedProducts as $product) {
 $total = $domXml->createElement('total_estoque', "R$" . number_format($totalEmEstoque, 2, ",", "."));
 $rootEl->appendChild($total);
 $domXml->save('relatorio_estoque.xml');
+exit;

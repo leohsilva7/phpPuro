@@ -21,7 +21,7 @@ foreach ($usersArray as $user) {
 if (empty($filteredUsers)) {
     http_response_code(404);
     echo "Not Found";
-    return;
+    exit;
 }
 $totalUsers = count($filteredUsers);
 $totalPages = max(1, $totalUsers / $limite);
@@ -35,4 +35,4 @@ $response = [
     ],
 ];
 echo json_encode($response, JSON_PRETTY_PRINT);
-return;
+exit;
