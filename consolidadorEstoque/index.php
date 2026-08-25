@@ -49,8 +49,6 @@ $domXml->formatOutput = true;
 $rootEl = $domXml->createElement('relatorio');
 $domXml->appendChild($rootEl);
 
-
-var_dump($combinedProducts);
 foreach ($combinedProducts as $product) {
     $productEl = $domXml->createElement('product');
     $productEl->setAttribute('ID', (string)$product['ID']);

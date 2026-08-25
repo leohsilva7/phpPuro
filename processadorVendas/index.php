@@ -31,5 +31,5 @@ $content = [
     'total_vendas' => number_format($total / 1000, 2, ",", "."),
     'categoria_mais_lucrativa' => number_format($maiorValorCentavos / 100, 2, ",", ".")
 ];
-file_put_contents($resultadosFile, json_encode($content));
+file_put_contents($resultadosFile, json_encode($content, JSON_PRETTY_PRINT));
 

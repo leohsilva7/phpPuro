@@ -1,1822 +1,1822 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <relatorio>
   <product ID="1">
-    <name>Brussels Sprouts</name>
+    <name>Heat-Resistant Silicone Mat</name>
     <price>109.99</price>
-    <slug>brussels-sprouts</slug>
+    <slug>heat-resistant-silicone-mat</slug>
     <quantity>8</quantity>
     <total>879,92</total>
   </product>
   <product ID="2">
-    <name>Sesame Ginger Dressing</name>
+    <name>Brussels Sprouts</name>
     <price>59.99</price>
-    <slug>sesame-ginger-dressing</slug>
+    <slug>brussels-sprouts</slug>
     <quantity>35</quantity>
     <total>2.099,65</total>
   </product>
   <product ID="3">
-    <name>Sea Salt Caramel Popcorn</name>
+    <name>Sesame Ginger Dressing</name>
     <price>24.99</price>
-    <slug>sea-salt-caramel-popcorn</slug>
+    <slug>sesame-ginger-dressing</slug>
     <quantity>84</quantity>
     <total>2.099,16</total>
   </product>
   <product ID="4">
-    <name>Nutty Granola Clusters</name>
+    <name>Sea Salt Caramel Popcorn</name>
     <price>59.99</price>
-    <slug>nutty-granola-clusters</slug>
+    <slug>sea-salt-caramel-popcorn</slug>
     <quantity>60</quantity>
     <total>3.599,40</total>
   </product>
   <product ID="5">
-    <name>Ceramic Non-Stick Frying Pan</name>
+    <name>Nutty Granola Clusters</name>
     <price>1.49</price>
-    <slug>ceramic-non-stick-frying-pan</slug>
+    <slug>nutty-granola-clusters</slug>
     <quantity>14</quantity>
     <total>20,86</total>
   </product>
   <product ID="6">
-    <name>Basil-infused Olive Oil</name>
+    <name>Ceramic Non-Stick Frying Pan</name>
     <price>34.99</price>
-    <slug>basil-infused-olive-oil</slug>
+    <slug>ceramic-non-stick-frying-pan</slug>
     <quantity>52</quantity>
     <total>1.819,48</total>
   </product>
   <product ID="7">
-    <name>Memory Card</name>
+    <name>Basil-infused Olive Oil</name>
     <price>79.99</price>
-    <slug>memory-card</slug>
+    <slug>basil-infused-olive-oil</slug>
     <quantity>19</quantity>
     <total>1.519,81</total>
   </product>
   <product ID="8">
-    <name>Air Fryer Oven</name>
+    <name>Memory Card</name>
     <price>2.29</price>
-    <slug>air-fryer-oven</slug>
+    <slug>memory-card</slug>
     <quantity>37</quantity>
     <total>84,73</total>
   </product>
   <product ID="9">
-    <name>Coconut Chips</name>
+    <name>Air Fryer Oven</name>
     <price>4.99</price>
-    <slug>coconut-chips</slug>
+    <slug>air-fryer-oven</slug>
     <quantity>66</quantity>
     <total>329,34</total>
   </product>
   <product ID="10">
-    <name>Kid's Fruit Snacks</name>
+    <name>Coconut Chips</name>
     <price>4.29</price>
-    <slug>kid's-fruit-snacks</slug>
+    <slug>coconut-chips</slug>
     <quantity>87</quantity>
     <total>373,23</total>
   </product>
   <product ID="11">
-    <name>Luxury Bathrobe</name>
+    <name>Kid's Fruit Snacks</name>
     <price>49.99</price>
-    <slug>luxury-bathrobe</slug>
+    <slug>kid-s-fruit-snacks</slug>
     <quantity>85</quantity>
     <total>4.249,15</total>
   </product>
   <product ID="12">
-    <name>Outdoor Inflatable Pool</name>
+    <name>Luxury Bathrobe</name>
     <price>15.99</price>
-    <slug>outdoor-inflatable-pool</slug>
+    <slug>luxury-bathrobe</slug>
     <quantity>65</quantity>
     <total>1.039,35</total>
   </product>
   <product ID="13">
-    <name>Poppy Seed Dressing</name>
+    <name>Outdoor Inflatable Pool</name>
     <price>59.99</price>
-    <slug>poppy-seed-dressing</slug>
+    <slug>outdoor-inflatable-pool</slug>
     <quantity>64</quantity>
     <total>3.839,36</total>
   </product>
   <product ID="14">
-    <name>Oven Mitts with Pocket</name>
+    <name>Poppy Seed Dressing</name>
     <price>7.99</price>
-    <slug>oven-mitts-with-pocket</slug>
+    <slug>poppy-seed-dressing</slug>
     <quantity>87</quantity>
     <total>695,13</total>
   </product>
   <product ID="15">
-    <name>Camping Lantern</name>
+    <name>Oven Mitts with Pocket</name>
     <price>59.99</price>
-    <slug>camping-lantern</slug>
+    <slug>oven-mitts-with-pocket</slug>
     <quantity>33</quantity>
     <total>1.979,67</total>
   </product>
   <product ID="16">
-    <name>Mini Air Purifier</name>
+    <name>Camping Lantern</name>
     <price>2.99</price>
-    <slug>mini-air-purifier</slug>
+    <slug>camping-lantern</slug>
     <quantity>26</quantity>
     <total>77,74</total>
   </product>
   <product ID="17">
-    <name>Digital Drawing Tablet</name>
+    <name>Mini Air Purifier</name>
     <price>29.99</price>
-    <slug>digital-drawing-tablet</slug>
+    <slug>mini-air-purifier</slug>
     <quantity>25</quantity>
     <total>749,75</total>
   </product>
   <product ID="18">
-    <name>Mediterranean Couscous Salad</name>
+    <name>Digital Drawing Tablet</name>
     <price>34.99</price>
-    <slug>mediterranean-couscous-salad</slug>
+    <slug>digital-drawing-tablet</slug>
     <quantity>100</quantity>
     <total>3.499,00</total>
   </product>
   <product ID="19">
-    <name>Classic Cheeseburger Mix</name>
+    <name>Mediterranean Couscous Salad</name>
     <price>8.99</price>
-    <slug>classic-cheeseburger-mix</slug>
+    <slug>mediterranean-couscous-salad</slug>
     <quantity>46</quantity>
     <total>413,54</total>
   </product>
   <product ID="20">
-    <name>Electric Kettle with Temperature Control</name>
+    <name>Classic Cheeseburger Mix</name>
     <price>14.99</price>
-    <slug>electric-kettle-with-temperature-control</slug>
+    <slug>classic-cheeseburger-mix</slug>
     <quantity>91</quantity>
     <total>1.364,09</total>
   </product>
   <product ID="21">
-    <name>Peach Yogurt</name>
+    <name>Electric Kettle with Temperature Control</name>
     <price>22.99</price>
-    <slug>peach-yogurt</slug>
+    <slug>electric-kettle-with-temperature-control</slug>
     <quantity>87</quantity>
     <total>2.000,13</total>
   </product>
   <product ID="22">
-    <name>Watercolor Set</name>
+    <name>Peach Yogurt</name>
     <price>49.99</price>
-    <slug>watercolor-set</slug>
+    <slug>peach-yogurt</slug>
     <quantity>87</quantity>
     <total>4.349,13</total>
   </product>
   <product ID="23">
-    <name>Mediterranean Couscous</name>
+    <name>Watercolor Set</name>
     <price>1.79</price>
-    <slug>mediterranean-couscous</slug>
+    <slug>watercolor-set</slug>
     <quantity>15</quantity>
     <total>26,85</total>
   </product>
   <product ID="24">
-    <name>Black Bean Salsa</name>
+    <name>Mediterranean Couscous</name>
     <price>2.49</price>
-    <slug>black-bean-salsa</slug>
+    <slug>mediterranean-couscous</slug>
     <quantity>4</quantity>
     <total>9,96</total>
   </product>
   <product ID="25">
-    <name>Roasted Red Pepper Sauce</name>
+    <name>Black Bean Salsa</name>
     <price>4.49</price>
-    <slug>roasted-red-pepper-sauce</slug>
+    <slug>black-bean-salsa</slug>
     <quantity>93</quantity>
     <total>417,57</total>
   </product>
   <product ID="26">
-    <name>Jalapeño Cornbread</name>
+    <name>Roasted Red Pepper Sauce</name>
     <price>22.99</price>
-    <slug>jalape~no-cornbread</slug>
+    <slug>roasted-red-pepper-sauce</slug>
     <quantity>7</quantity>
     <total>160,93</total>
   </product>
   <product ID="27">
-    <name>Leather Wallet</name>
+    <name>Jalapeño Cornbread</name>
     <price>2.29</price>
-    <slug>leather-wallet</slug>
+    <slug>jalape-no-cornbread</slug>
     <quantity>52</quantity>
     <total>119,08</total>
   </product>
   <product ID="28">
-    <name>Desk Lamp with USB Port</name>
+    <name>Leather Wallet</name>
     <price>2.59</price>
-    <slug>desk-lamp-with-usb-port</slug>
+    <slug>leather-wallet</slug>
     <quantity>56</quantity>
     <total>145,04</total>
   </product>
   <product ID="29">
-    <name>Gaming Mousepad</name>
+    <name>Desk Lamp with USB Port</name>
     <price>1.99</price>
-    <slug>gaming-mousepad</slug>
+    <slug>desk-lamp-with-usb-port</slug>
     <quantity>98</quantity>
     <total>195,02</total>
   </product>
   <product ID="30">
-    <name>Chocolate Chip Muffins</name>
+    <name>Gaming Mousepad</name>
     <price>5.99</price>
-    <slug>chocolate-chip-muffins</slug>
+    <slug>gaming-mousepad</slug>
     <quantity>24</quantity>
     <total>143,76</total>
   </product>
   <product ID="31">
-    <name>Frozen Cauliflower Rice</name>
+    <name>Chocolate Chip Muffins</name>
     <price>4.99</price>
-    <slug>frozen-cauliflower-rice</slug>
+    <slug>chocolate-chip-muffins</slug>
     <quantity>44</quantity>
     <total>219,56</total>
   </product>
   <product ID="32">
-    <name>Smartphone Camera Lens Kit</name>
+    <name>Frozen Cauliflower Rice</name>
     <price>39.99</price>
-    <slug>smartphone-camera-lens-kit</slug>
+    <slug>frozen-cauliflower-rice</slug>
     <quantity>56</quantity>
     <total>2.239,44</total>
   </product>
   <product ID="33">
-    <name>Underwater Camera</name>
+    <name>Smartphone Camera Lens Kit</name>
     <price>19.99</price>
-    <slug>underwater-camera</slug>
+    <slug>smartphone-camera-lens-kit</slug>
     <quantity>76</quantity>
     <total>1.519,24</total>
   </product>
   <product ID="34">
-    <name>Sweet Chili Thai Sauce</name>
+    <name>Underwater Camera</name>
     <price>2.99</price>
-    <slug>sweet-chili-thai-sauce</slug>
+    <slug>underwater-camera</slug>
     <quantity>35</quantity>
     <total>104,65</total>
   </product>
   <product ID="35">
-    <name>Collapsible Colander</name>
+    <name>Sweet Chili Thai Sauce</name>
     <price>2.79</price>
-    <slug>collapsible-colander</slug>
+    <slug>sweet-chili-thai-sauce</slug>
     <quantity>91</quantity>
     <total>253,89</total>
   </product>
   <product ID="36">
-    <name>Spice Rack</name>
+    <name>Collapsible Colander</name>
     <price>29.99</price>
-    <slug>spice-rack</slug>
+    <slug>collapsible-colander</slug>
     <quantity>25</quantity>
     <total>749,75</total>
   </product>
   <product ID="37">
-    <name>Wireless HDMI Transmitter</name>
+    <name>Spice Rack</name>
     <price>3.99</price>
-    <slug>wireless-hdmi-transmitter</slug>
+    <slug>spice-rack</slug>
     <quantity>60</quantity>
     <total>239,40</total>
   </product>
   <product ID="38">
-    <name>Adjustable Standing Desk</name>
+    <name>Wireless HDMI Transmitter</name>
     <price>15.99</price>
-    <slug>adjustable-standing-desk</slug>
+    <slug>wireless-hdmi-transmitter</slug>
     <quantity>76</quantity>
     <total>1.215,24</total>
   </product>
   <product ID="39">
-    <name>LED Christmas Tree Lights</name>
+    <name>Adjustable Standing Desk</name>
     <price>2.49</price>
-    <slug>led-christmas-tree-lights</slug>
+    <slug>adjustable-standing-desk</slug>
     <quantity>83</quantity>
     <total>206,67</total>
   </product>
   <product ID="40">
-    <name>Organic Granola Cereal</name>
+    <name>LED Christmas Tree Lights</name>
     <price>25.99</price>
-    <slug>organic-granola-cereal</slug>
+    <slug>led-christmas-tree-lights</slug>
     <quantity>70</quantity>
     <total>1.819,30</total>
   </product>
   <product ID="41">
-    <name>Coconut Oil Spray</name>
+    <name>Organic Granola Cereal</name>
     <price>39.99</price>
-    <slug>coconut-oil-spray</slug>
+    <slug>organic-granola-cereal</slug>
     <quantity>40</quantity>
     <total>1.599,60</total>
   </product>
   <product ID="42">
-    <name>Eco-Friendly Stainless Steel Straws</name>
+    <name>Coconut Oil Spray</name>
     <price>2.79</price>
-    <slug>eco-friendly-stainless-steel-straws</slug>
+    <slug>coconut-oil-spray</slug>
     <quantity>61</quantity>
     <total>170,19</total>
   </product>
   <product ID="43">
-    <name>Baked Falafel Balls</name>
+    <name>Eco-Friendly Stainless Steel Straws</name>
     <price>2.69</price>
-    <slug>baked-falafel-balls</slug>
+    <slug>eco-friendly-stainless-steel-straws</slug>
     <quantity>6</quantity>
     <total>16,14</total>
   </product>
   <product ID="44">
-    <name>Foot Massager Machine</name>
+    <name>Baked Falafel Balls</name>
     <price>899.99</price>
-    <slug>foot-massager-machine</slug>
+    <slug>baked-falafel-balls</slug>
     <quantity>46</quantity>
     <total>41.399,54</total>
   </product>
   <product ID="45">
-    <name>Mini Cordless Vacuum Cleaner</name>
+    <name>Foot Massager Machine</name>
     <price>5.99</price>
-    <slug>mini-cordless-vacuum-cleaner</slug>
+    <slug>foot-massager-machine</slug>
     <quantity>66</quantity>
     <total>395,34</total>
   </product>
   <product ID="46">
-    <name>Pine Nuts</name>
+    <name>Mini Cordless Vacuum Cleaner</name>
     <price>39.99</price>
-    <slug>pine-nuts</slug>
+    <slug>mini-cordless-vacuum-cleaner</slug>
     <quantity>27</quantity>
     <total>1.079,73</total>
   </product>
   <product ID="47">
-    <name>Smartphone Gimbal Stabilizer</name>
+    <name>Pine Nuts</name>
     <price>89.99</price>
-    <slug>smartphone-gimbal-stabilizer</slug>
+    <slug>pine-nuts</slug>
     <quantity>59</quantity>
     <total>5.309,41</total>
   </product>
   <product ID="48">
-    <name>Stainless Steel Water Bottle</name>
+    <name>Smartphone Gimbal Stabilizer</name>
     <price>12.99</price>
-    <slug>stainless-steel-water-bottle</slug>
+    <slug>smartphone-gimbal-stabilizer</slug>
     <quantity>11</quantity>
     <total>142,89</total>
   </product>
   <product ID="49">
-    <name>Honey Butter Popcorn</name>
+    <name>Stainless Steel Water Bottle</name>
     <price>39.99</price>
-    <slug>honey-butter-popcorn</slug>
+    <slug>stainless-steel-water-bottle</slug>
     <quantity>28</quantity>
     <total>1.119,72</total>
   </product>
   <product ID="50">
-    <name>Cinnamon Spiced Almonds</name>
+    <name>Honey Butter Popcorn</name>
     <price>4.29</price>
-    <slug>cinnamon-spiced-almonds</slug>
+    <slug>honey-butter-popcorn</slug>
     <quantity>49</quantity>
     <total>210,21</total>
   </product>
   <product ID="51">
-    <name>Wireless Mouse</name>
+    <name>Cinnamon Spiced Almonds</name>
     <price>5.49</price>
-    <slug>wireless-mouse</slug>
+    <slug>cinnamon-spiced-almonds</slug>
     <quantity>84</quantity>
     <total>461,16</total>
   </product>
   <product ID="52">
-    <name>Fashionable Fanny Pack</name>
+    <name>Wireless Mouse</name>
     <price>9.99</price>
-    <slug>fashionable-fanny-pack</slug>
+    <slug>wireless-mouse</slug>
     <quantity>61</quantity>
     <total>609,39</total>
   </product>
   <product ID="53">
-    <name>Buffalo Chicken Dip</name>
+    <name>Fashionable Fanny Pack</name>
     <price>12.99</price>
-    <slug>buffalo-chicken-dip</slug>
+    <slug>fashionable-fanny-pack</slug>
     <quantity>50</quantity>
     <total>649,50</total>
   </product>
   <product ID="54">
-    <name>High-Speed HDMI Cable</name>
+    <name>Buffalo Chicken Dip</name>
     <price>59.99</price>
-    <slug>high-speed-hdmi-cable</slug>
+    <slug>buffalo-chicken-dip</slug>
     <quantity>54</quantity>
     <total>3.239,46</total>
   </product>
   <product ID="55">
-    <name>Puzzle 3D Model Kit</name>
+    <name>High-Speed HDMI Cable</name>
     <price>199.99</price>
-    <slug>puzzle-3d-model-kit</slug>
+    <slug>high-speed-hdmi-cable</slug>
     <quantity>66</quantity>
     <total>13.199,34</total>
   </product>
   <product ID="56">
-    <name>Electric Rice Cooker</name>
+    <name>Puzzle 3D Model Kit</name>
     <price>109.99</price>
-    <slug>electric-rice-cooker</slug>
+    <slug>puzzle-3d-model-kit</slug>
     <quantity>55</quantity>
     <total>6.049,45</total>
   </product>
   <product ID="57">
-    <name>Vanilla Almond Granola</name>
+    <name>Electric Rice Cooker</name>
     <price>3.59</price>
-    <slug>vanilla-almond-granola</slug>
+    <slug>electric-rice-cooker</slug>
     <quantity>29</quantity>
     <total>104,11</total>
   </product>
   <product ID="58">
-    <name>Beef Taco Skillet</name>
+    <name>Vanilla Almond Granola</name>
     <price>1.29</price>
-    <slug>beef-taco-skillet</slug>
+    <slug>vanilla-almond-granola</slug>
     <quantity>64</quantity>
     <total>82,56</total>
   </product>
   <product ID="59">
-    <name>Frozen Fruit Medley</name>
+    <name>Beef Taco Skillet</name>
     <price>39.99</price>
-    <slug>frozen-fruit-medley</slug>
+    <slug>beef-taco-skillet</slug>
     <quantity>97</quantity>
     <total>3.879,03</total>
   </product>
   <product ID="60">
-    <name>Chicken Parmesan Dinner Kit</name>
+    <name>Frozen Fruit Medley</name>
     <price>39.99</price>
-    <slug>chicken-parmesan-dinner-kit</slug>
+    <slug>frozen-fruit-medley</slug>
     <quantity>8</quantity>
     <total>319,92</total>
   </product>
   <product ID="61">
-    <name>Digital Stopwatch Timer</name>
+    <name>Chicken Parmesan Dinner Kit</name>
     <price>29.99</price>
-    <slug>digital-stopwatch-timer</slug>
+    <slug>chicken-parmesan-dinner-kit</slug>
     <quantity>28</quantity>
     <total>839,72</total>
   </product>
   <product ID="62">
-    <name>Bock Beer Mustard</name>
+    <name>Digital Stopwatch Timer</name>
     <price>5.49</price>
-    <slug>bock-beer-mustard</slug>
+    <slug>digital-stopwatch-timer</slug>
     <quantity>86</quantity>
     <total>472,14</total>
   </product>
   <product ID="63">
-    <name>Cable Knit Beanie</name>
+    <name>Bock Beer Mustard</name>
     <price>6.89</price>
-    <slug>cable-knit-beanie</slug>
+    <slug>bock-beer-mustard</slug>
     <quantity>32</quantity>
     <total>220,48</total>
   </product>
   <product ID="64">
-    <name>Italian Sausage Links</name>
+    <name>Cable Knit Beanie</name>
     <price>34.99</price>
-    <slug>italian-sausage-links</slug>
+    <slug>cable-knit-beanie</slug>
     <quantity>54</quantity>
     <total>1.889,46</total>
   </product>
   <product ID="65">
-    <name>Digital Drawing Tablet</name>
+    <name>Italian Sausage Links</name>
     <price>34.99</price>
-    <slug>digital-drawing-tablet</slug>
+    <slug>italian-sausage-links</slug>
     <quantity>22</quantity>
     <total>769,78</total>
   </product>
   <product ID="66">
-    <name>Tomato Basil Soup</name>
+    <name>Digital Drawing Tablet</name>
     <price>59.99</price>
-    <slug>tomato-basil-soup</slug>
+    <slug>digital-drawing-tablet</slug>
     <quantity>98</quantity>
     <total>5.879,02</total>
   </product>
   <product ID="67">
-    <name>Honey Sesame Cashews</name>
+    <name>Tomato Basil Soup</name>
     <price>2.99</price>
-    <slug>honey-sesame-cashews</slug>
+    <slug>tomato-basil-soup</slug>
     <quantity>49</quantity>
     <total>146,51</total>
   </product>
   <product ID="68">
-    <name>Cocktail Shaker Set</name>
+    <name>Honey Sesame Cashews</name>
     <price>39.99</price>
-    <slug>cocktail-shaker-set</slug>
+    <slug>honey-sesame-cashews</slug>
     <quantity>31</quantity>
     <total>1.239,69</total>
   </product>
   <product ID="69">
-    <name>Cilantro Lime Rice</name>
+    <name>Cocktail Shaker Set</name>
     <price>34.99</price>
-    <slug>cilantro-lime-rice</slug>
+    <slug>cocktail-shaker-set</slug>
     <quantity>85</quantity>
     <total>2.974,15</total>
   </product>
   <product ID="70">
-    <name>Children's Educational Puzzle</name>
+    <name>Cilantro Lime Rice</name>
     <price>59.99</price>
-    <slug>children's-educational-puzzle</slug>
+    <slug>cilantro-lime-rice</slug>
     <quantity>70</quantity>
     <total>4.199,30</total>
   </product>
   <product ID="71">
-    <name>Spicy Thai Noodles</name>
+    <name>Children's Educational Puzzle</name>
     <price>2.99</price>
-    <slug>spicy-thai-noodles</slug>
+    <slug>children-s-educational-puzzle</slug>
     <quantity>22</quantity>
     <total>65,78</total>
   </product>
   <product ID="72">
-    <name>Coconut Curry Chicken</name>
+    <name>Spicy Thai Noodles</name>
     <price>15.99</price>
-    <slug>coconut-curry-chicken</slug>
+    <slug>spicy-thai-noodles</slug>
     <quantity>15</quantity>
     <total>239,85</total>
   </product>
   <product ID="73">
-    <name>Chicken Broth</name>
+    <name>Coconut Curry Chicken</name>
     <price>24.99</price>
-    <slug>chicken-broth</slug>
+    <slug>coconut-curry-chicken</slug>
     <quantity>15</quantity>
     <total>374,85</total>
   </product>
   <product ID="74">
-    <name>Zucchini Noodles</name>
+    <name>Chicken Broth</name>
     <price>6.99</price>
-    <slug>zucchini-noodles</slug>
+    <slug>chicken-broth</slug>
     <quantity>27</quantity>
     <total>188,73</total>
   </product>
   <product ID="75">
-    <name>Spinach and Ricotta Ravioli</name>
+    <name>Zucchini Noodles</name>
     <price>3.59</price>
-    <slug>spinach-and-ricotta-ravioli</slug>
+    <slug>zucchini-noodles</slug>
     <quantity>58</quantity>
     <total>208,22</total>
   </product>
   <product ID="76">
-    <name>Cold Brew Coffee Maker</name>
+    <name>Spinach and Ricotta Ravioli</name>
     <price>19.99</price>
-    <slug>cold-brew-coffee-maker</slug>
+    <slug>spinach-and-ricotta-ravioli</slug>
     <quantity>98</quantity>
     <total>1.959,02</total>
   </product>
   <product ID="77">
-    <name>Compact Dishwasher</name>
+    <name>Cold Brew Coffee Maker</name>
     <price>39.99</price>
-    <slug>compact-dishwasher</slug>
+    <slug>cold-brew-coffee-maker</slug>
     <quantity>53</quantity>
     <total>2.119,47</total>
   </product>
   <product ID="78">
-    <name>Underwater Camera</name>
+    <name>Compact Dishwasher</name>
     <price>19.99</price>
-    <slug>underwater-camera</slug>
+    <slug>compact-dishwasher</slug>
     <quantity>98</quantity>
     <total>1.959,02</total>
   </product>
   <product ID="79">
-    <name>Lightweight Backpacking Tent</name>
+    <name>Underwater Camera</name>
     <price>1.79</price>
-    <slug>lightweight-backpacking-tent</slug>
+    <slug>underwater-camera</slug>
     <quantity>22</quantity>
     <total>39,38</total>
   </product>
   <product ID="80">
-    <name>Spicy Thai Noodles</name>
+    <name>Lightweight Backpacking Tent</name>
     <price>29.99</price>
-    <slug>spicy-thai-noodles</slug>
+    <slug>lightweight-backpacking-tent</slug>
     <quantity>80</quantity>
     <total>2.399,20</total>
   </product>
   <product ID="81">
-    <name>Solar Garden Lights</name>
+    <name>Spicy Thai Noodles</name>
     <price>15.99</price>
-    <slug>solar-garden-lights</slug>
+    <slug>spicy-thai-noodles</slug>
     <quantity>31</quantity>
     <total>495,69</total>
   </product>
   <product ID="82">
-    <name>Peach Mango Smoothie</name>
+    <name>Solar Garden Lights</name>
     <price>29.99</price>
-    <slug>peach-mango-smoothie</slug>
+    <slug>solar-garden-lights</slug>
     <quantity>77</quantity>
     <total>2.309,23</total>
   </product>
   <product ID="83">
-    <name>Fleece Lined Leggings</name>
+    <name>Peach Mango Smoothie</name>
     <price>29.99</price>
-    <slug>fleece-lined-leggings</slug>
+    <slug>peach-mango-smoothie</slug>
     <quantity>27</quantity>
     <total>809,73</total>
   </product>
   <product ID="84">
-    <name>Nutty Quinoa Salad</name>
+    <name>Fleece Lined Leggings</name>
     <price>3.99</price>
-    <slug>nutty-quinoa-salad</slug>
+    <slug>fleece-lined-leggings</slug>
     <quantity>6</quantity>
     <total>23,94</total>
   </product>
   <product ID="85">
-    <name>Organic Black Bean Burger</name>
+    <name>Nutty Quinoa Salad</name>
     <price>18.99</price>
-    <slug>organic-black-bean-burger</slug>
+    <slug>nutty-quinoa-salad</slug>
     <quantity>43</quantity>
     <total>816,57</total>
   </product>
   <product ID="86">
-    <name>Personal Blender with Travel Lid</name>
+    <name>Organic Black Bean Burger</name>
     <price>2.79</price>
-    <slug>personal-blender-with-travel-lid</slug>
+    <slug>organic-black-bean-burger</slug>
     <quantity>52</quantity>
     <total>145,08</total>
   </product>
   <product ID="87">
-    <name>Pet Reflective Vest</name>
+    <name>Personal Blender with Travel Lid</name>
     <price>69.99</price>
-    <slug>pet-reflective-vest</slug>
+    <slug>personal-blender-with-travel-lid</slug>
     <quantity>68</quantity>
     <total>4.759,32</total>
   </product>
   <product ID="88">
-    <name>Digital Food Thermometer</name>
+    <name>Pet Reflective Vest</name>
     <price>29.99</price>
-    <slug>digital-food-thermometer</slug>
+    <slug>pet-reflective-vest</slug>
     <quantity>76</quantity>
     <total>2.279,24</total>
   </product>
   <product ID="89">
-    <name>Oven Thermometer</name>
+    <name>Digital Food Thermometer</name>
     <price>2.79</price>
-    <slug>oven-thermometer</slug>
+    <slug>digital-food-thermometer</slug>
     <quantity>88</quantity>
     <total>245,52</total>
   </product>
   <product ID="90">
-    <name>Kids' Building Blocks</name>
+    <name>Oven Thermometer</name>
     <price>4.99</price>
-    <slug>kids'-building-blocks</slug>
+    <slug>oven-thermometer</slug>
     <quantity>5</quantity>
     <total>24,95</total>
   </product>
   <product ID="91">
-    <name>Fall-Themed Table Runner</name>
+    <name>Kids' Building Blocks</name>
     <price>22.99</price>
-    <slug>fall-themed-table-runner</slug>
+    <slug>kids-building-blocks</slug>
     <quantity>23</quantity>
     <total>528,77</total>
   </product>
   <product ID="92">
-    <name>Dark Chocolate Covered Almonds</name>
+    <name>Fall-Themed Table Runner</name>
     <price>5.29</price>
-    <slug>dark-chocolate-covered-almonds</slug>
+    <slug>fall-themed-table-runner</slug>
     <quantity>51</quantity>
     <total>269,79</total>
   </product>
   <product ID="93">
-    <name>Honey Roasted Chickpeas</name>
+    <name>Dark Chocolate Covered Almonds</name>
     <price>89.99</price>
-    <slug>honey-roasted-chickpeas</slug>
+    <slug>dark-chocolate-covered-almonds</slug>
     <quantity>96</quantity>
     <total>8.639,04</total>
   </product>
   <product ID="94">
-    <name>Cajun Seasoning</name>
+    <name>Honey Roasted Chickpeas</name>
     <price>39.99</price>
-    <slug>cajun-seasoning</slug>
+    <slug>honey-roasted-chickpeas</slug>
     <quantity>36</quantity>
     <total>1.439,64</total>
   </product>
   <product ID="95">
-    <name>Wireless Charger Stand</name>
+    <name>Cajun Seasoning</name>
     <price>6.49</price>
-    <slug>wireless-charger-stand</slug>
+    <slug>cajun-seasoning</slug>
     <quantity>65</quantity>
     <total>421,85</total>
   </product>
   <product ID="96">
-    <name>Cordless Electric Screwdriver</name>
+    <name>Wireless Charger Stand</name>
     <price>89.99</price>
-    <slug>cordless-electric-screwdriver</slug>
+    <slug>wireless-charger-stand</slug>
     <quantity>2</quantity>
     <total>179,98</total>
   </product>
   <product ID="97">
-    <name>Pasta (Fusilli)</name>
+    <name>Cordless Electric Screwdriver</name>
     <price>3.29</price>
-    <slug>pasta-(fusilli)</slug>
+    <slug>cordless-electric-screwdriver</slug>
     <quantity>28</quantity>
     <total>92,12</total>
   </product>
   <product ID="98">
-    <name>Radish Chips</name>
+    <name>Pasta (Fusilli)</name>
     <price>22.99</price>
-    <slug>radish-chips</slug>
+    <slug>pasta-fusilli-</slug>
     <quantity>80</quantity>
     <total>1.839,20</total>
   </product>
   <product ID="99">
-    <name>Barbecue Chicken Pizza</name>
+    <name>Radish Chips</name>
     <price>19.99</price>
-    <slug>barbecue-chicken-pizza</slug>
+    <slug>radish-chips</slug>
     <quantity>61</quantity>
     <total>1.219,39</total>
   </product>
   <product ID="100">
-    <name>Puff Pastry</name>
+    <name>Barbecue Chicken Pizza</name>
     <price>14.99</price>
-    <slug>puff-pastry</slug>
+    <slug>barbecue-chicken-pizza</slug>
     <quantity>25</quantity>
     <total>374,75</total>
   </product>
   <product ID="101">
-    <name>Wireless Charger Stand</name>
+    <name>Puff Pastry</name>
     <price>39.99</price>
-    <slug>wireless-charger-stand</slug>
+    <slug>puff-pastry</slug>
     <quantity>3</quantity>
     <total>119,97</total>
   </product>
   <product ID="102">
-    <name>Portable UV Sterilizer</name>
+    <name>Wireless Charger Stand</name>
     <price>2.29</price>
-    <slug>portable-uv-sterilizer</slug>
+    <slug>wireless-charger-stand</slug>
     <quantity>65</quantity>
     <total>148,85</total>
   </product>
   <product ID="103">
-    <name>Adjustable Standing Desk</name>
+    <name>Portable UV Sterilizer</name>
     <price>5.99</price>
-    <slug>adjustable-standing-desk</slug>
+    <slug>portable-uv-sterilizer</slug>
     <quantity>31</quantity>
     <total>185,69</total>
   </product>
   <product ID="104">
-    <name>Travel Mug with Leak-Proof Lid</name>
+    <name>Adjustable Standing Desk</name>
     <price>3.99</price>
-    <slug>travel-mug-with-leak-proof-lid</slug>
+    <slug>adjustable-standing-desk</slug>
     <quantity>82</quantity>
     <total>327,18</total>
   </product>
   <product ID="105">
-    <name>Bock Beer Mustard</name>
+    <name>Travel Mug with Leak-Proof Lid</name>
     <price>3.49</price>
-    <slug>bock-beer-mustard</slug>
+    <slug>travel-mug-with-leak-proof-lid</slug>
     <quantity>44</quantity>
     <total>153,56</total>
   </product>
   <product ID="106">
-    <name>Electrolyte Water Bottle</name>
+    <name>Bock Beer Mustard</name>
     <price>3.99</price>
-    <slug>electrolyte-water-bottle</slug>
+    <slug>bock-beer-mustard</slug>
     <quantity>81</quantity>
     <total>323,19</total>
   </product>
   <product ID="107">
-    <name>Classic Chicken Noodle Soup</name>
+    <name>Electrolyte Water Bottle</name>
     <price>29.99</price>
-    <slug>classic-chicken-noodle-soup</slug>
+    <slug>electrolyte-water-bottle</slug>
     <quantity>1</quantity>
     <total>29,99</total>
   </product>
   <product ID="108">
-    <name>Organic Fruit Salad</name>
+    <name>Classic Chicken Noodle Soup</name>
     <price>39.99</price>
-    <slug>organic-fruit-salad</slug>
+    <slug>classic-chicken-noodle-soup</slug>
     <quantity>47</quantity>
     <total>1.879,53</total>
   </product>
   <product ID="109">
-    <name>Organic Blueberries</name>
+    <name>Organic Fruit Salad</name>
     <price>3.89</price>
-    <slug>organic-blueberries</slug>
+    <slug>organic-fruit-salad</slug>
     <quantity>33</quantity>
     <total>128,37</total>
   </product>
   <product ID="110">
-    <name>Car Diagnostic Scanner</name>
+    <name>Organic Blueberries</name>
     <price>3.99</price>
-    <slug>car-diagnostic-scanner</slug>
+    <slug>organic-blueberries</slug>
     <quantity>37</quantity>
     <total>147,63</total>
   </product>
   <product ID="111">
-    <name>Garam Masala Spice Blend</name>
+    <name>Car Diagnostic Scanner</name>
     <price>169.99</price>
-    <slug>garam-masala-spice-blend</slug>
+    <slug>car-diagnostic-scanner</slug>
     <quantity>54</quantity>
     <total>9.179,46</total>
   </product>
   <product ID="112">
-    <name>Organic Baby Carrots</name>
+    <name>Garam Masala Spice Blend</name>
     <price>54.99</price>
-    <slug>organic-baby-carrots</slug>
+    <slug>garam-masala-spice-blend</slug>
     <quantity>41</quantity>
     <total>2.254,59</total>
   </product>
   <product ID="113">
-    <name>Pet Tracking Collar</name>
+    <name>Organic Baby Carrots</name>
     <price>2.99</price>
-    <slug>pet-tracking-collar</slug>
+    <slug>organic-baby-carrots</slug>
     <quantity>42</quantity>
     <total>125,58</total>
   </product>
   <product ID="114">
-    <name>Pet Caress Brush</name>
+    <name>Pet Tracking Collar</name>
     <price>29.99</price>
-    <slug>pet-caress-brush</slug>
+    <slug>pet-tracking-collar</slug>
     <quantity>12</quantity>
     <total>359,88</total>
   </product>
   <product ID="115">
-    <name>Set of Decorative Storage Bins</name>
+    <name>Pet Caress Brush</name>
     <price>19.99</price>
-    <slug>set-of-decorative-storage-bins</slug>
+    <slug>pet-caress-brush</slug>
     <quantity>61</quantity>
     <total>1.219,39</total>
   </product>
   <product ID="116">
-    <name>Maxi Wrap Dress</name>
+    <name>Set of Decorative Storage Bins</name>
     <price>299.99</price>
-    <slug>maxi-wrap-dress</slug>
+    <slug>set-of-decorative-storage-bins</slug>
     <quantity>13</quantity>
     <total>3.899,87</total>
   </product>
   <product ID="117">
-    <name>Harvest Grain Salad</name>
+    <name>Maxi Wrap Dress</name>
     <price>29.99</price>
-    <slug>harvest-grain-salad</slug>
+    <slug>maxi-wrap-dress</slug>
     <quantity>68</quantity>
     <total>2.039,32</total>
   </product>
   <product ID="118">
-    <name>Hot Salsa</name>
+    <name>Harvest Grain Salad</name>
     <price>4.99</price>
-    <slug>hot-salsa</slug>
+    <slug>harvest-grain-salad</slug>
     <quantity>46</quantity>
     <total>229,54</total>
   </product>
   <product ID="119">
-    <name>Sliced Bell Peppers</name>
+    <name>Hot Salsa</name>
     <price>12.99</price>
-    <slug>sliced-bell-peppers</slug>
+    <slug>hot-salsa</slug>
     <quantity>71</quantity>
     <total>922,29</total>
   </product>
   <product ID="120">
-    <name>Halloween Decoration Set</name>
+    <name>Sliced Bell Peppers</name>
     <price>4.19</price>
-    <slug>halloween-decoration-set</slug>
+    <slug>sliced-bell-peppers</slug>
     <quantity>6</quantity>
     <total>25,14</total>
   </product>
   <product ID="121">
-    <name>Protein Bar Variety Pack</name>
+    <name>Halloween Decoration Set</name>
     <price>3.99</price>
-    <slug>protein-bar-variety-pack</slug>
+    <slug>halloween-decoration-set</slug>
     <quantity>37</quantity>
     <total>147,63</total>
   </product>
   <product ID="122">
-    <name>Foam Building Blocks for Kids</name>
+    <name>Protein Bar Variety Pack</name>
     <price>3.99</price>
-    <slug>foam-building-blocks-for-kids</slug>
+    <slug>protein-bar-variety-pack</slug>
     <quantity>43</quantity>
     <total>171,57</total>
   </product>
   <product ID="123">
-    <name>Whisk Set</name>
+    <name>Foam Building Blocks for Kids</name>
     <price>4.29</price>
-    <slug>whisk-set</slug>
+    <slug>foam-building-blocks-for-kids</slug>
     <quantity>70</quantity>
     <total>300,30</total>
   </product>
   <product ID="124">
-    <name>Chicken Breasts</name>
+    <name>Whisk Set</name>
     <price>34.99</price>
-    <slug>chicken-breasts</slug>
+    <slug>whisk-set</slug>
     <quantity>53</quantity>
     <total>1.854,47</total>
   </product>
   <product ID="125">
-    <name>Air Mattress</name>
+    <name>Chicken Breasts</name>
     <price>39.99</price>
-    <slug>air-mattress</slug>
+    <slug>chicken-breasts</slug>
     <quantity>80</quantity>
     <total>3.199,20</total>
   </product>
   <product ID="126">
-    <name>Classic Vanilla Fudge</name>
+    <name>Air Mattress</name>
     <price>34.99</price>
-    <slug>classic-vanilla-fudge</slug>
+    <slug>air-mattress</slug>
     <quantity>22</quantity>
     <total>769,78</total>
   </product>
   <product ID="127">
-    <name>Digital Photo Frame</name>
+    <name>Classic Vanilla Fudge</name>
     <price>7.99</price>
-    <slug>digital-photo-frame</slug>
+    <slug>classic-vanilla-fudge</slug>
     <quantity>45</quantity>
     <total>359,55</total>
   </product>
   <product ID="128">
-    <name>Canvas Wall Art</name>
+    <name>Digital Photo Frame</name>
     <price>9.99</price>
-    <slug>canvas-wall-art</slug>
+    <slug>digital-photo-frame</slug>
     <quantity>24</quantity>
     <total>239,76</total>
   </product>
   <product ID="129">
-    <name>Honey Roasted Peanuts</name>
+    <name>Canvas Wall Art</name>
     <price>22.99</price>
-    <slug>honey-roasted-peanuts</slug>
+    <slug>canvas-wall-art</slug>
     <quantity>59</quantity>
     <total>1.356,41</total>
   </product>
   <product ID="130">
-    <name>Children's Science Experiment Lab Kit</name>
+    <name>Honey Roasted Peanuts</name>
     <price>5.49</price>
-    <slug>children's-science-experiment-lab-kit</slug>
+    <slug>honey-roasted-peanuts</slug>
     <quantity>25</quantity>
     <total>137,25</total>
   </product>
   <product ID="131">
-    <name>Wireless Wi-Fi Extender</name>
+    <name>Children's Science Experiment Lab Kit</name>
     <price>129.99</price>
-    <slug>wireless-wi-fi-extender</slug>
+    <slug>children-s-science-experiment-lab-kit</slug>
     <quantity>59</quantity>
     <total>7.669,41</total>
   </product>
   <product ID="132">
-    <name>Balsamic Glaze</name>
+    <name>Wireless Wi-Fi Extender</name>
     <price>3.19</price>
-    <slug>balsamic-glaze</slug>
+    <slug>wireless-wi-fi-extender</slug>
     <quantity>48</quantity>
     <total>153,12</total>
   </product>
   <product ID="133">
-    <name>Wireless Earbud Silicone Covers</name>
+    <name>Balsamic Glaze</name>
     <price>24.99</price>
-    <slug>wireless-earbud-silicone-covers</slug>
+    <slug>balsamic-glaze</slug>
     <quantity>47</quantity>
     <total>1.174,53</total>
   </product>
   <product ID="134">
-    <name>Yoga Wheel</name>
+    <name>Wireless Earbud Silicone Covers</name>
     <price>5.79</price>
-    <slug>yoga-wheel</slug>
+    <slug>wireless-earbud-silicone-covers</slug>
     <quantity>26</quantity>
     <total>150,54</total>
   </product>
   <product ID="135">
-    <name>Lemon Dill Salmon</name>
+    <name>Yoga Wheel</name>
     <price>2.99</price>
-    <slug>lemon-dill-salmon</slug>
+    <slug>yoga-wheel</slug>
     <quantity>28</quantity>
     <total>83,72</total>
   </product>
   <product ID="136">
-    <name>Compact Portable Grill</name>
+    <name>Lemon Dill Salmon</name>
     <price>39.99</price>
-    <slug>compact-portable-grill</slug>
+    <slug>lemon-dill-salmon</slug>
     <quantity>79</quantity>
     <total>3.159,21</total>
   </product>
   <product ID="137">
-    <name>Wooden Blocks</name>
+    <name>Compact Portable Grill</name>
     <price>29.99</price>
-    <slug>wooden-blocks</slug>
+    <slug>compact-portable-grill</slug>
     <quantity>30</quantity>
     <total>899,70</total>
   </product>
   <product ID="138">
-    <name>LED Desk Lamp with USB Charging Port</name>
+    <name>Wooden Blocks</name>
     <price>39.99</price>
-    <slug>led-desk-lamp-with-usb-charging-port</slug>
+    <slug>wooden-blocks</slug>
     <quantity>39</quantity>
     <total>1.559,61</total>
   </product>
   <product ID="139">
-    <name>Portable Blender</name>
+    <name>LED Desk Lamp with USB Charging Port</name>
     <price>4.19</price>
-    <slug>portable-blender</slug>
+    <slug>led-desk-lamp-with-usb-charging-port</slug>
     <quantity>1</quantity>
     <total>4,19</total>
   </product>
   <product ID="140">
-    <name>Stainless Steel Cutlery Set</name>
+    <name>Portable Blender</name>
     <price>69.99</price>
-    <slug>stainless-steel-cutlery-set</slug>
+    <slug>portable-blender</slug>
     <quantity>5</quantity>
     <total>349,95</total>
   </product>
   <product ID="141">
-    <name>Repair Tool Set for Home Improvement</name>
+    <name>Stainless Steel Cutlery Set</name>
     <price>18.99</price>
-    <slug>repair-tool-set-for-home-improvement</slug>
+    <slug>stainless-steel-cutlery-set</slug>
     <quantity>31</quantity>
     <total>588,69</total>
   </product>
   <product ID="142">
-    <name>Rechargeable Electric Screwdriver</name>
+    <name>Repair Tool Set for Home Improvement</name>
     <price>14.99</price>
-    <slug>rechargeable-electric-screwdriver</slug>
+    <slug>repair-tool-set-for-home-improvement</slug>
     <quantity>61</quantity>
     <total>914,39</total>
   </product>
   <product ID="143">
-    <name>Pet Grooming Glove</name>
+    <name>Rechargeable Electric Screwdriver</name>
     <price>2.99</price>
-    <slug>pet-grooming-glove</slug>
+    <slug>rechargeable-electric-screwdriver</slug>
     <quantity>98</quantity>
     <total>293,02</total>
   </product>
   <product ID="144">
-    <name>Personal Blender</name>
+    <name>Pet Grooming Glove</name>
     <price>5.99</price>
-    <slug>personal-blender</slug>
+    <slug>pet-grooming-glove</slug>
     <quantity>34</quantity>
     <total>203,66</total>
   </product>
   <product ID="145">
-    <name>Wireless Earbuds</name>
+    <name>Personal Blender</name>
     <price>4.29</price>
-    <slug>wireless-earbuds</slug>
+    <slug>personal-blender</slug>
     <quantity>32</quantity>
     <total>137,28</total>
   </product>
   <product ID="146">
-    <name>Vegetarian Sausage Links</name>
+    <name>Wireless Earbuds</name>
     <price>1.89</price>
-    <slug>vegetarian-sausage-links</slug>
+    <slug>wireless-earbuds</slug>
     <quantity>56</quantity>
     <total>105,84</total>
   </product>
   <product ID="147">
-    <name>Classic Cheeseburger Mix</name>
+    <name>Vegetarian Sausage Links</name>
     <price>2.49</price>
-    <slug>classic-cheeseburger-mix</slug>
+    <slug>vegetarian-sausage-links</slug>
     <quantity>74</quantity>
     <total>184,26</total>
   </product>
   <product ID="148">
-    <name>Honey Lemon Tea</name>
+    <name>Classic Cheeseburger Mix</name>
     <price>45.99</price>
-    <slug>honey-lemon-tea</slug>
+    <slug>classic-cheeseburger-mix</slug>
     <quantity>88</quantity>
     <total>4.047,12</total>
   </product>
   <product ID="149">
-    <name>Smartphone Car Mount with Wireless Charging</name>
+    <name>Honey Lemon Tea</name>
     <price>3.99</price>
-    <slug>smartphone-car-mount-with-wireless-charging</slug>
+    <slug>honey-lemon-tea</slug>
     <quantity>98</quantity>
     <total>391,02</total>
   </product>
   <product ID="150">
-    <name>Scent Diffuser Oil</name>
+    <name>Smartphone Car Mount with Wireless Charging</name>
     <price>1.29</price>
-    <slug>scent-diffuser-oil</slug>
+    <slug>smartphone-car-mount-with-wireless-charging</slug>
     <quantity>57</quantity>
     <total>73,53</total>
   </product>
   <product ID="151">
-    <name>Ergonomic Mouse Pad with Wrist Support</name>
+    <name>Scent Diffuser Oil</name>
     <price>29.99</price>
-    <slug>ergonomic-mouse-pad-with-wrist-support</slug>
+    <slug>scent-diffuser-oil</slug>
     <quantity>77</quantity>
     <total>2.309,23</total>
   </product>
   <product ID="152">
-    <name>Honey Sriracha Chicken Bites</name>
+    <name>Ergonomic Mouse Pad with Wrist Support</name>
     <price>2.49</price>
-    <slug>honey-sriracha-chicken-bites</slug>
+    <slug>ergonomic-mouse-pad-with-wrist-support</slug>
     <quantity>64</quantity>
     <total>159,36</total>
   </product>
   <product ID="153">
-    <name>Balsamic Salad Dressing</name>
+    <name>Honey Sriracha Chicken Bites</name>
     <price>29.99</price>
-    <slug>balsamic-salad-dressing</slug>
+    <slug>honey-sriracha-chicken-bites</slug>
     <quantity>15</quantity>
     <total>449,85</total>
   </product>
   <product ID="154">
-    <name>Travel Jewelry Case</name>
+    <name>Balsamic Salad Dressing</name>
     <price>24.99</price>
-    <slug>travel-jewelry-case</slug>
+    <slug>balsamic-salad-dressing</slug>
     <quantity>84</quantity>
     <total>2.099,16</total>
   </product>
   <product ID="155">
-    <name>Smartphone Photography Ring Light</name>
+    <name>Travel Jewelry Case</name>
     <price>7.19</price>
-    <slug>smartphone-photography-ring-light</slug>
+    <slug>travel-jewelry-case</slug>
     <quantity>61</quantity>
     <total>438,59</total>
   </product>
   <product ID="156">
-    <name>Portable SSD</name>
+    <name>Smartphone Photography Ring Light</name>
     <price>4.99</price>
-    <slug>portable-ssd</slug>
+    <slug>smartphone-photography-ring-light</slug>
     <quantity>70</quantity>
     <total>349,30</total>
   </product>
   <product ID="157">
-    <name>Bamboo Memory Foam Pillow</name>
+    <name>Portable SSD</name>
     <price>9.99</price>
-    <slug>bamboo-memory-foam-pillow</slug>
+    <slug>portable-ssd</slug>
     <quantity>87</quantity>
     <total>869,13</total>
   </product>
   <product ID="158">
-    <name>Portable Jump Starter</name>
+    <name>Bamboo Memory Foam Pillow</name>
     <price>39.99</price>
-    <slug>portable-jump-starter</slug>
+    <slug>bamboo-memory-foam-pillow</slug>
     <quantity>96</quantity>
     <total>3.839,04</total>
   </product>
   <product ID="159">
-    <name>Window Bird Feeder</name>
+    <name>Portable Jump Starter</name>
     <price>24.99</price>
-    <slug>window-bird-feeder</slug>
+    <slug>portable-jump-starter</slug>
     <quantity>59</quantity>
     <total>1.474,41</total>
   </product>
   <product ID="160">
-    <name>Yoga Mat</name>
+    <name>Window Bird Feeder</name>
     <price>3.49</price>
-    <slug>yoga-mat</slug>
+    <slug>window-bird-feeder</slug>
     <quantity>2</quantity>
     <total>6,98</total>
   </product>
   <product ID="161">
-    <name>Balsamic Glaze</name>
+    <name>Yoga Mat</name>
     <price>249.99</price>
-    <slug>balsamic-glaze</slug>
+    <slug>yoga-mat</slug>
     <quantity>6</quantity>
     <total>1.499,94</total>
   </product>
   <product ID="162">
-    <name>Two-Tone Windbreaker</name>
+    <name>Balsamic Glaze</name>
     <price>3.29</price>
-    <slug>two-tone-windbreaker</slug>
+    <slug>balsamic-glaze</slug>
     <quantity>86</quantity>
     <total>282,94</total>
   </product>
   <product ID="163">
-    <name>Tabletop Fire Pit</name>
+    <name>Two-Tone Windbreaker</name>
     <price>6.99</price>
-    <slug>tabletop-fire-pit</slug>
+    <slug>two-tone-windbreaker</slug>
     <quantity>17</quantity>
     <total>118,83</total>
   </product>
   <product ID="164">
-    <name>Avocados</name>
+    <name>Tabletop Fire Pit</name>
     <price>49.99</price>
-    <slug>avocados</slug>
+    <slug>tabletop-fire-pit</slug>
     <quantity>10</quantity>
     <total>499,90</total>
   </product>
   <product ID="165">
-    <name>Dark Chocolate Covered Almonds</name>
+    <name>Avocados</name>
     <price>2.99</price>
-    <slug>dark-chocolate-covered-almonds</slug>
+    <slug>avocados</slug>
     <quantity>96</quantity>
     <total>287,04</total>
   </product>
   <product ID="166">
-    <name>Chocolate Chip Muffins</name>
+    <name>Dark Chocolate Covered Almonds</name>
     <price>24.99</price>
-    <slug>chocolate-chip-muffins</slug>
+    <slug>dark-chocolate-covered-almonds</slug>
     <quantity>46</quantity>
     <total>1.149,54</total>
   </product>
   <product ID="167">
-    <name>Kid's Fruit Snacks</name>
+    <name>Chocolate Chip Muffins</name>
     <price>19.99</price>
-    <slug>kid's-fruit-snacks</slug>
+    <slug>chocolate-chip-muffins</slug>
     <quantity>10</quantity>
     <total>199,90</total>
   </product>
   <product ID="168">
-    <name>Organic Granola Cereal</name>
+    <name>Kid's Fruit Snacks</name>
     <price>19.99</price>
-    <slug>organic-granola-cereal</slug>
+    <slug>kid-s-fruit-snacks</slug>
     <quantity>3</quantity>
     <total>59,97</total>
   </product>
   <product ID="169">
-    <name>Almond Joy Snack Bars</name>
+    <name>Organic Granola Cereal</name>
     <price>6.99</price>
-    <slug>almond-joy-snack-bars</slug>
+    <slug>organic-granola-cereal</slug>
     <quantity>74</quantity>
     <total>517,26</total>
   </product>
   <product ID="170">
-    <name>Deep Tissue Massage Gun</name>
+    <name>Almond Joy Snack Bars</name>
     <price>39.99</price>
-    <slug>deep-tissue-massage-gun</slug>
+    <slug>almond-joy-snack-bars</slug>
     <quantity>88</quantity>
     <total>3.519,12</total>
   </product>
   <product ID="171">
-    <name>Honey Lemon Tea</name>
+    <name>Deep Tissue Massage Gun</name>
     <price>9.99</price>
-    <slug>honey-lemon-tea</slug>
+    <slug>deep-tissue-massage-gun</slug>
     <quantity>70</quantity>
     <total>699,30</total>
   </product>
   <product ID="172">
-    <name>Chocolate Chip Energy Balls</name>
+    <name>Honey Lemon Tea</name>
     <price>24.99</price>
-    <slug>chocolate-chip-energy-balls</slug>
+    <slug>honey-lemon-tea</slug>
     <quantity>22</quantity>
     <total>549,78</total>
   </product>
   <product ID="173">
-    <name>Handmade Soap Making Kit</name>
+    <name>Chocolate Chip Energy Balls</name>
     <price>199.99</price>
-    <slug>handmade-soap-making-kit</slug>
+    <slug>chocolate-chip-energy-balls</slug>
     <quantity>53</quantity>
     <total>10.599,47</total>
   </product>
   <product ID="174">
-    <name>Sun-Dried Tomato Pesto</name>
+    <name>Handmade Soap Making Kit</name>
     <price>4.49</price>
-    <slug>sun-dried-tomato-pesto</slug>
+    <slug>handmade-soap-making-kit</slug>
     <quantity>89</quantity>
     <total>399,61</total>
   </product>
   <product ID="175">
-    <name>Rainbow Veggie Chips</name>
+    <name>Sun-Dried Tomato Pesto</name>
     <price>5.99</price>
-    <slug>rainbow-veggie-chips</slug>
+    <slug>sun-dried-tomato-pesto</slug>
     <quantity>24</quantity>
     <total>143,76</total>
   </product>
   <product ID="176">
-    <name>Car Diagnostic Scanner</name>
+    <name>Rainbow Veggie Chips</name>
     <price>5.29</price>
-    <slug>car-diagnostic-scanner</slug>
+    <slug>rainbow-veggie-chips</slug>
     <quantity>64</quantity>
     <total>338,56</total>
   </product>
   <product ID="177">
-    <name>Aeropress Coffee Maker</name>
+    <name>Car Diagnostic Scanner</name>
     <price>199.99</price>
-    <slug>aeropress-coffee-maker</slug>
+    <slug>car-diagnostic-scanner</slug>
     <quantity>36</quantity>
     <total>7.199,64</total>
   </product>
   <product ID="178">
-    <name>Woven Storage Baskets</name>
+    <name>Aeropress Coffee Maker</name>
     <price>3.99</price>
-    <slug>woven-storage-baskets</slug>
+    <slug>aeropress-coffee-maker</slug>
     <quantity>99</quantity>
     <total>395,01</total>
   </product>
   <product ID="179">
-    <name>Potato Wedge Seasoning</name>
+    <name>Woven Storage Baskets</name>
     <price>6.49</price>
-    <slug>potato-wedge-seasoning</slug>
+    <slug>woven-storage-baskets</slug>
     <quantity>25</quantity>
     <total>162,25</total>
   </product>
   <product ID="180">
-    <name>Roasted Red Pepper Sauce</name>
+    <name>Potato Wedge Seasoning</name>
     <price>39.99</price>
-    <slug>roasted-red-pepper-sauce</slug>
+    <slug>potato-wedge-seasoning</slug>
     <quantity>8</quantity>
     <total>319,92</total>
   </product>
   <product ID="181">
-    <name>Pineapple Coconut Bars</name>
+    <name>Roasted Red Pepper Sauce</name>
     <price>4.49</price>
-    <slug>pineapple-coconut-bars</slug>
+    <slug>roasted-red-pepper-sauce</slug>
     <quantity>75</quantity>
     <total>336,75</total>
   </product>
   <product ID="182">
-    <name>Sporty Cap</name>
+    <name>Pineapple Coconut Bars</name>
     <price>19.99</price>
-    <slug>sporty-cap</slug>
+    <slug>pineapple-coconut-bars</slug>
     <quantity>37</quantity>
     <total>739,63</total>
   </product>
   <product ID="183">
-    <name>Roasted Chickpeas</name>
+    <name>Sporty Cap</name>
     <price>4.99</price>
-    <slug>roasted-chickpeas</slug>
+    <slug>sporty-cap</slug>
     <quantity>52</quantity>
     <total>259,48</total>
   </product>
   <product ID="184">
-    <name>Comfortable Jogger Pants</name>
+    <name>Roasted Chickpeas</name>
     <price>2.49</price>
-    <slug>comfortable-jogger-pants</slug>
+    <slug>roasted-chickpeas</slug>
     <quantity>20</quantity>
     <total>49,80</total>
   </product>
   <product ID="185">
-    <name>Electric Screwdriver</name>
+    <name>Comfortable Jogger Pants</name>
     <price>5.49</price>
-    <slug>electric-screwdriver</slug>
+    <slug>comfortable-jogger-pants</slug>
     <quantity>76</quantity>
     <total>417,24</total>
   </product>
   <product ID="186">
-    <name>Craft Beer Mustard</name>
+    <name>Electric Screwdriver</name>
     <price>19.99</price>
-    <slug>craft-beer-mustard</slug>
+    <slug>electric-screwdriver</slug>
     <quantity>63</quantity>
     <total>1.259,37</total>
   </product>
   <product ID="187">
-    <name>Dish Rack</name>
+    <name>Craft Beer Mustard</name>
     <price>34.99</price>
-    <slug>dish-rack</slug>
+    <slug>craft-beer-mustard</slug>
     <quantity>11</quantity>
     <total>384,89</total>
   </product>
   <product ID="188">
-    <name>Honey Garlic Sauce</name>
+    <name>Dish Rack</name>
     <price>8.99</price>
-    <slug>honey-garlic-sauce</slug>
+    <slug>dish-rack</slug>
     <quantity>61</quantity>
     <total>548,39</total>
   </product>
   <product ID="189">
-    <name>Tailored Blazer</name>
+    <name>Honey Garlic Sauce</name>
     <price>3.29</price>
-    <slug>tailored-blazer</slug>
+    <slug>honey-garlic-sauce</slug>
     <quantity>18</quantity>
     <total>59,22</total>
   </product>
   <product ID="190">
-    <name>Lemon Herb Quinoa</name>
+    <name>Tailored Blazer</name>
     <price>3.29</price>
-    <slug>lemon-herb-quinoa</slug>
+    <slug>tailored-blazer</slug>
     <quantity>29</quantity>
     <total>95,41</total>
   </product>
   <product ID="191">
-    <name>Spinach Pizza Rolls</name>
+    <name>Lemon Herb Quinoa</name>
     <price>4.99</price>
-    <slug>spinach-pizza-rolls</slug>
+    <slug>lemon-herb-quinoa</slug>
     <quantity>76</quantity>
     <total>379,24</total>
   </product>
   <product ID="192">
-    <name>Portable Electric Fan</name>
+    <name>Spinach Pizza Rolls</name>
     <price>149.99</price>
-    <slug>portable-electric-fan</slug>
+    <slug>spinach-pizza-rolls</slug>
     <quantity>96</quantity>
     <total>14.399,04</total>
   </product>
   <product ID="193">
-    <name>Pumpkin Spice Granola</name>
+    <name>Portable Electric Fan</name>
     <price>3.99</price>
-    <slug>pumpkin-spice-granola</slug>
+    <slug>portable-electric-fan</slug>
     <quantity>14</quantity>
     <total>55,86</total>
   </product>
   <product ID="194">
-    <name>Personal Blender with Cups</name>
+    <name>Pumpkin Spice Granola</name>
     <price>39.99</price>
-    <slug>personal-blender-with-cups</slug>
+    <slug>pumpkin-spice-granola</slug>
     <quantity>44</quantity>
     <total>1.759,56</total>
   </product>
   <product ID="195">
-    <name>Electric Toothbrush</name>
+    <name>Personal Blender with Cups</name>
     <price>39.99</price>
-    <slug>electric-toothbrush</slug>
+    <slug>personal-blender-with-cups</slug>
     <quantity>27</quantity>
     <total>1.079,73</total>
   </product>
   <product ID="196">
-    <name>Herbal Tea Infuser</name>
+    <name>Electric Toothbrush</name>
     <price>3.49</price>
-    <slug>herbal-tea-infuser</slug>
+    <slug>electric-toothbrush</slug>
     <quantity>92</quantity>
     <total>321,08</total>
   </product>
   <product ID="197">
-    <name>Wireless Security System</name>
+    <name>Herbal Tea Infuser</name>
     <price>8.49</price>
-    <slug>wireless-security-system</slug>
+    <slug>herbal-tea-infuser</slug>
     <quantity>69</quantity>
     <total>585,81</total>
   </product>
   <product ID="198">
-    <name>Ceramic Non-Stick Frying Pan</name>
+    <name>Wireless Security System</name>
     <price>299.99</price>
-    <slug>ceramic-non-stick-frying-pan</slug>
+    <slug>wireless-security-system</slug>
     <quantity>78</quantity>
     <total>23.399,22</total>
   </product>
   <product ID="199">
-    <name>Artisan Pickles</name>
+    <name>Ceramic Non-Stick Frying Pan</name>
     <price>7.99</price>
-    <slug>artisan-pickles</slug>
+    <slug>ceramic-non-stick-frying-pan</slug>
     <quantity>67</quantity>
     <total>535,33</total>
   </product>
   <product ID="200">
-    <name>Thai Coconut Curry Sauce</name>
+    <name>Artisan Pickles</name>
     <price>2.49</price>
-    <slug>thai-coconut-curry-sauce</slug>
+    <slug>artisan-pickles</slug>
     <quantity>86</quantity>
     <total>214,14</total>
   </product>
   <product ID="201">
-    <name>Camping Chair</name>
+    <name>Thai Coconut Curry Sauce</name>
     <price>29.99</price>
-    <slug>camping-chair</slug>
+    <slug>thai-coconut-curry-sauce</slug>
     <quantity>43</quantity>
     <total>1.289,57</total>
   </product>
   <product ID="202">
-    <name>Zesty Garlic Marinade</name>
+    <name>Camping Chair</name>
     <price>2.49</price>
-    <slug>zesty-garlic-marinade</slug>
+    <slug>camping-chair</slug>
     <quantity>33</quantity>
     <total>82,17</total>
   </product>
   <product ID="203">
-    <name>Coconut Granola</name>
+    <name>Zesty Garlic Marinade</name>
     <price>1.99</price>
-    <slug>coconut-granola</slug>
+    <slug>zesty-garlic-marinade</slug>
     <quantity>37</quantity>
     <total>73,63</total>
   </product>
   <product ID="204">
-    <name>Peanut Butter Pretzel Nuggets</name>
+    <name>Coconut Granola</name>
     <price>29.99</price>
-    <slug>peanut-butter-pretzel-nuggets</slug>
+    <slug>coconut-granola</slug>
     <quantity>57</quantity>
     <total>1.709,43</total>
   </product>
   <product ID="205">
-    <name>Plant-Based Cookbook</name>
+    <name>Peanut Butter Pretzel Nuggets</name>
     <price>3.79</price>
-    <slug>plant-based-cookbook</slug>
+    <slug>peanut-butter-pretzel-nuggets</slug>
     <quantity>62</quantity>
     <total>234,98</total>
   </product>
   <product ID="206">
-    <name>Honey Almond Granola Bars</name>
+    <name>Plant-Based Cookbook</name>
     <price>29.99</price>
-    <slug>honey-almond-granola-bars</slug>
+    <slug>plant-based-cookbook</slug>
     <quantity>46</quantity>
     <total>1.379,54</total>
   </product>
   <product ID="207">
-    <name>Oversized Denim Shirt</name>
+    <name>Honey Almond Granola Bars</name>
     <price>2.99</price>
-    <slug>oversized-denim-shirt</slug>
+    <slug>honey-almond-granola-bars</slug>
     <quantity>52</quantity>
     <total>155,48</total>
   </product>
   <product ID="208">
-    <name>Basil Lemonade</name>
+    <name>Oversized Denim Shirt</name>
     <price>3.49</price>
-    <slug>basil-lemonade</slug>
+    <slug>oversized-denim-shirt</slug>
     <quantity>51</quantity>
     <total>177,99</total>
   </product>
   <product ID="209">
-    <name>Graphic Tee</name>
+    <name>Basil Lemonade</name>
     <price>39.99</price>
-    <slug>graphic-tee</slug>
+    <slug>basil-lemonade</slug>
     <quantity>2</quantity>
     <total>79,98</total>
   </product>
   <product ID="210">
-    <name>Mesh Laundry Bags Set</name>
+    <name>Graphic Tee</name>
     <price>5.99</price>
-    <slug>mesh-laundry-bags-set</slug>
+    <slug>graphic-tee</slug>
     <quantity>88</quantity>
     <total>527,12</total>
   </product>
   <product ID="211">
-    <name>Robot Vacuum Cleaner</name>
+    <name>Mesh Laundry Bags Set</name>
     <price>1.99</price>
-    <slug>robot-vacuum-cleaner</slug>
+    <slug>mesh-laundry-bags-set</slug>
     <quantity>20</quantity>
     <total>39,80</total>
   </product>
   <product ID="212">
-    <name>Peanut Butter Filled Pretzels</name>
+    <name>Robot Vacuum Cleaner</name>
     <price>99.99</price>
-    <slug>peanut-butter-filled-pretzels</slug>
+    <slug>robot-vacuum-cleaner</slug>
     <quantity>93</quantity>
     <total>9.299,07</total>
   </product>
   <product ID="213">
-    <name>Electric Can Opener</name>
+    <name>Peanut Butter Filled Pretzels</name>
     <price>6.29</price>
-    <slug>electric-can-opener</slug>
+    <slug>peanut-butter-filled-pretzels</slug>
     <quantity>54</quantity>
     <total>339,66</total>
   </product>
   <product ID="214">
-    <name>Teriyaki Stir-Fry Sauce</name>
+    <name>Electric Can Opener</name>
     <price>9.99</price>
-    <slug>teriyaki-stir-fry-sauce</slug>
+    <slug>electric-can-opener</slug>
     <quantity>33</quantity>
     <total>329,67</total>
   </product>
   <product ID="215">
-    <name>Multi-Function Smartphone Holder</name>
+    <name>Teriyaki Stir-Fry Sauce</name>
     <price>249.99</price>
-    <slug>multi-function-smartphone-holder</slug>
+    <slug>teriyaki-stir-fry-sauce</slug>
     <quantity>79</quantity>
     <total>19.749,21</total>
   </product>
   <product ID="216">
-    <name>Warm Knit Beanie</name>
+    <name>Multi-Function Smartphone Holder</name>
     <price>12.99</price>
-    <slug>warm-knit-beanie</slug>
+    <slug>multi-function-smartphone-holder</slug>
     <quantity>29</quantity>
     <total>376,71</total>
   </product>
   <product ID="217">
-    <name>Essential White Button-Up</name>
+    <name>Warm Knit Beanie</name>
     <price>169.99</price>
-    <slug>essential-white-button-up</slug>
+    <slug>warm-knit-beanie</slug>
     <quantity>37</quantity>
     <total>6.289,63</total>
   </product>
   <product ID="218">
-    <name>Magnetic Puzzle Board</name>
+    <name>Essential White Button-Up</name>
     <price>3.49</price>
-    <slug>magnetic-puzzle-board</slug>
+    <slug>essential-white-button-up</slug>
     <quantity>15</quantity>
     <total>52,35</total>
   </product>
   <product ID="219">
-    <name>Cinnamon Roll Protein Bar</name>
+    <name>Magnetic Puzzle Board</name>
     <price>1.29</price>
-    <slug>cinnamon-roll-protein-bar</slug>
+    <slug>magnetic-puzzle-board</slug>
     <quantity>21</quantity>
     <total>27,09</total>
   </product>
   <product ID="220">
-    <name>Mobile Workbench</name>
+    <name>Cinnamon Roll Protein Bar</name>
     <price>4.99</price>
-    <slug>mobile-workbench</slug>
+    <slug>cinnamon-roll-protein-bar</slug>
     <quantity>33</quantity>
     <total>164,67</total>
   </product>
   <product ID="221">
-    <name>Hydration Backpack</name>
+    <name>Mobile Workbench</name>
     <price>19.99</price>
-    <slug>hydration-backpack</slug>
+    <slug>mobile-workbench</slug>
     <quantity>99</quantity>
     <total>1.979,01</total>
   </product>
   <product ID="222">
-    <name>Fishing Tackle Box</name>
+    <name>Hydration Backpack</name>
     <price>5.49</price>
-    <slug>fishing-tackle-box</slug>
+    <slug>hydration-backpack</slug>
     <quantity>92</quantity>
     <total>505,08</total>
   </product>
   <product ID="223">
-    <name>Wireless Wi-Fi Extender</name>
+    <name>Fishing Tackle Box</name>
     <price>3.49</price>
-    <slug>wireless-wi-fi-extender</slug>
+    <slug>fishing-tackle-box</slug>
     <quantity>96</quantity>
     <total>335,04</total>
   </product>
   <product ID="224">
-    <name>Sports Windbreaker</name>
+    <name>Wireless Wi-Fi Extender</name>
     <price>7.99</price>
-    <slug>sports-windbreaker</slug>
+    <slug>wireless-wi-fi-extender</slug>
     <quantity>36</quantity>
     <total>287,64</total>
   </product>
   <product ID="225">
-    <name>Wrist Support Brace</name>
+    <name>Sports Windbreaker</name>
     <price>2.99</price>
-    <slug>wrist-support-brace</slug>
+    <slug>sports-windbreaker</slug>
     <quantity>73</quantity>
     <total>218,27</total>
   </product>
   <product ID="226">
-    <name>Electric Hot Pot</name>
+    <name>Wrist Support Brace</name>
     <price>59.99</price>
-    <slug>electric-hot-pot</slug>
+    <slug>wrist-support-brace</slug>
     <quantity>24</quantity>
     <total>1.439,76</total>
   </product>
   <product ID="227">
-    <name>Safety Pin Dispenser</name>
+    <name>Electric Hot Pot</name>
     <price>19.99</price>
-    <slug>safety-pin-dispenser</slug>
+    <slug>electric-hot-pot</slug>
     <quantity>31</quantity>
     <total>619,69</total>
   </product>
   <product ID="228">
-    <name>Rechargeable Electric Toothbrush</name>
+    <name>Safety Pin Dispenser</name>
     <price>24.99</price>
-    <slug>rechargeable-electric-toothbrush</slug>
+    <slug>safety-pin-dispenser</slug>
     <quantity>51</quantity>
     <total>1.274,49</total>
   </product>
   <product ID="229">
-    <name>Coffee Grinder</name>
+    <name>Rechargeable Electric Toothbrush</name>
     <price>24.99</price>
-    <slug>coffee-grinder</slug>
+    <slug>rechargeable-electric-toothbrush</slug>
     <quantity>80</quantity>
     <total>1.999,20</total>
   </product>
   <product ID="230">
-    <name>Vegetable and Cheese Quesadillas</name>
+    <name>Coffee Grinder</name>
     <price>89.99</price>
-    <slug>vegetable-and-cheese-quesadillas</slug>
+    <slug>coffee-grinder</slug>
     <quantity>30</quantity>
     <total>2.699,70</total>
   </product>
   <product ID="231">
-    <name>Homemade Salsa</name>
+    <name>Vegetable and Cheese Quesadillas</name>
     <price>39.99</price>
-    <slug>homemade-salsa</slug>
+    <slug>vegetable-and-cheese-quesadillas</slug>
     <quantity>24</quantity>
     <total>959,76</total>
   </product>
   <product ID="232">
-    <name>Kale Chips</name>
+    <name>Homemade Salsa</name>
     <price>54.99</price>
-    <slug>kale-chips</slug>
+    <slug>homemade-salsa</slug>
     <quantity>4</quantity>
     <total>219,96</total>
   </product>
   <product ID="233">
-    <name>Savory Oats</name>
+    <name>Kale Chips</name>
     <price>49.99</price>
-    <slug>savory-oats</slug>
+    <slug>kale-chips</slug>
     <quantity>15</quantity>
     <total>749,85</total>
   </product>
   <product ID="234">
-    <name>Fitness Smartwatch</name>
+    <name>Savory Oats</name>
     <price>15.99</price>
-    <slug>fitness-smartwatch</slug>
+    <slug>savory-oats</slug>
     <quantity>52</quantity>
     <total>831,48</total>
   </product>
   <product ID="235">
-    <name>Collapsible Folding Chair</name>
+    <name>Fitness Smartwatch</name>
     <price>3.99</price>
-    <slug>collapsible-folding-chair</slug>
+    <slug>fitness-smartwatch</slug>
     <quantity>20</quantity>
     <total>79,80</total>
   </product>
   <product ID="236">
-    <name>Pet Waterer with Filtration</name>
+    <name>Collapsible Folding Chair</name>
     <price>29.99</price>
-    <slug>pet-waterer-with-filtration</slug>
+    <slug>collapsible-folding-chair</slug>
     <quantity>56</quantity>
     <total>1.679,44</total>
   </product>
   <product ID="237">
-    <name>Fitness Resistance Bands</name>
+    <name>Pet Waterer with Filtration</name>
     <price>8.49</price>
-    <slug>fitness-resistance-bands</slug>
+    <slug>pet-waterer-with-filtration</slug>
     <quantity>65</quantity>
     <total>551,85</total>
   </product>
   <product ID="238">
-    <name>Applewood Smoked Bacon</name>
+    <name>Fitness Resistance Bands</name>
     <price>59.99</price>
-    <slug>applewood-smoked-bacon</slug>
+    <slug>fitness-resistance-bands</slug>
     <quantity>99</quantity>
     <total>5.939,01</total>
   </product>
   <product ID="239">
-    <name>Over-Ear Headphones</name>
+    <name>Applewood Smoked Bacon</name>
     <price>14.99</price>
-    <slug>over-ear-headphones</slug>
+    <slug>applewood-smoked-bacon</slug>
     <quantity>57</quantity>
     <total>854,43</total>
   </product>
   <product ID="240">
-    <name>Cauliflower Rice Stir-Fry</name>
+    <name>Over-Ear Headphones</name>
     <price>3.39</price>
-    <slug>cauliflower-rice-stir-fry</slug>
+    <slug>over-ear-headphones</slug>
     <quantity>75</quantity>
     <total>254,25</total>
   </product>
   <product ID="241">
-    <name>Lemon Pepper Seasoning</name>
+    <name>Cauliflower Rice Stir-Fry</name>
     <price>39.99</price>
-    <slug>lemon-pepper-seasoning</slug>
+    <slug>cauliflower-rice-stir-fry</slug>
     <quantity>39</quantity>
     <total>1.559,61</total>
   </product>
   <product ID="242">
-    <name>Weighted Blanket for Adults</name>
+    <name>Lemon Pepper Seasoning</name>
     <price>4.49</price>
-    <slug>weighted-blanket-for-adults</slug>
+    <slug>lemon-pepper-seasoning</slug>
     <quantity>68</quantity>
     <total>305,32</total>
   </product>
   <product ID="243">
-    <name>Honey Wheat Pretzels</name>
+    <name>Weighted Blanket for Adults</name>
     <price>49.99</price>
-    <slug>honey-wheat-pretzels</slug>
+    <slug>weighted-blanket-for-adults</slug>
     <quantity>36</quantity>
     <total>1.799,64</total>
   </product>
   <product ID="244">
-    <name>Glass Water Bottle</name>
+    <name>Honey Wheat Pretzels</name>
     <price>79.99</price>
-    <slug>glass-water-bottle</slug>
+    <slug>honey-wheat-pretzels</slug>
     <quantity>36</quantity>
     <total>2.879,64</total>
   </product>
   <product ID="245">
-    <name>Party Mini Dress</name>
+    <name>Glass Water Bottle</name>
     <price>39.99</price>
-    <slug>party-mini-dress</slug>
+    <slug>glass-water-bottle</slug>
     <quantity>10</quantity>
     <total>399,90</total>
   </product>
   <product ID="246">
-    <name>Pet Safety Belt for Car</name>
+    <name>Party Mini Dress</name>
     <price>4.99</price>
-    <slug>pet-safety-belt-for-car</slug>
+    <slug>party-mini-dress</slug>
     <quantity>100</quantity>
     <total>499,00</total>
   </product>
   <product ID="247">
-    <name>Coconut Yogurt</name>
+    <name>Pet Safety Belt for Car</name>
     <price>6.49</price>
-    <slug>coconut-yogurt</slug>
+    <slug>pet-safety-belt-for-car</slug>
     <quantity>24</quantity>
     <total>155,76</total>
   </product>
   <product ID="248">
-    <name>Pasta Portion Control Measure</name>
+    <name>Coconut Yogurt</name>
     <price>39.99</price>
-    <slug>pasta-portion-control-measure</slug>
+    <slug>coconut-yogurt</slug>
     <quantity>41</quantity>
     <total>1.639,59</total>
   </product>
   <product ID="249">
-    <name>Pet Bed</name>
+    <name>Pasta Portion Control Measure</name>
     <price>6.49</price>
-    <slug>pet-bed</slug>
+    <slug>pasta-portion-control-measure</slug>
     <quantity>77</quantity>
     <total>499,73</total>
   </product>
   <product ID="250">
-    <name>Pet Camera with Treat Dispenser</name>
+    <name>Pet Bed</name>
     <price>34.99</price>
-    <slug>pet-camera-with-treat-dispenser</slug>
+    <slug>pet-bed</slug>
     <quantity>75</quantity>
     <total>2.624,25</total>
   </product>
   <product ID="251">
-    <name>Cotton Sweatpants</name>
+    <name>Pet Camera with Treat Dispenser</name>
     <price>59.99</price>
-    <slug>cotton-sweatpants</slug>
+    <slug>pet-camera-with-treat-dispenser</slug>
     <quantity>92</quantity>
     <total>5.519,08</total>
   </product>
   <product ID="252">
-    <name>Organic Whole Grain Oats</name>
+    <name>Cotton Sweatpants</name>
     <price>4.19</price>
-    <slug>organic-whole-grain-oats</slug>
+    <slug>cotton-sweatpants</slug>
     <quantity>84</quantity>
     <total>351,96</total>
   </product>
   <product ID="253">
-    <name>Blue Denim Jeans</name>
+    <name>Organic Whole Grain Oats</name>
     <price>24.99</price>
-    <slug>blue-denim-jeans</slug>
+    <slug>organic-whole-grain-oats</slug>
     <quantity>36</quantity>
     <total>899,64</total>
   </product>
   <product ID="254">
-    <name>Tea Set with Infuser</name>
+    <name>Blue Denim Jeans</name>
     <price>14.99</price>
-    <slug>tea-set-with-infuser</slug>
+    <slug>blue-denim-jeans</slug>
     <quantity>52</quantity>
     <total>779,48</total>
   </product>
   <product ID="255">
-    <name>Creamy Garlic Mashed Potatoes</name>
+    <name>Tea Set with Infuser</name>
     <price>2.79</price>
-    <slug>creamy-garlic-mashed-potatoes</slug>
+    <slug>tea-set-with-infuser</slug>
     <quantity>76</quantity>
     <total>212,04</total>
   </product>
   <product ID="256">
-    <name>Foam Muscle Roller</name>
+    <name>Creamy Garlic Mashed Potatoes</name>
     <price>15.99</price>
-    <slug>foam-muscle-roller</slug>
+    <slug>creamy-garlic-mashed-potatoes</slug>
     <quantity>78</quantity>
     <total>1.247,22</total>
   </product>
   <product ID="257">
-    <name>Magnetic Whiteboard</name>
+    <name>Foam Muscle Roller</name>
     <price>19.99</price>
-    <slug>magnetic-whiteboard</slug>
+    <slug>foam-muscle-roller</slug>
     <quantity>49</quantity>
     <total>979,51</total>
   </product>
   <product ID="258">
-    <name>Wireless HDMI Transmitter</name>
+    <name>Magnetic Whiteboard</name>
     <price>2.99</price>
-    <slug>wireless-hdmi-transmitter</slug>
+    <slug>magnetic-whiteboard</slug>
     <quantity>4</quantity>
     <total>11,96</total>
   </product>
   <product ID="259">
-    <name>Green Tea Matcha Powder</name>
+    <name>Wireless HDMI Transmitter</name>
     <price>5.99</price>
-    <slug>green-tea-matcha-powder</slug>
+    <slug>wireless-hdmi-transmitter</slug>
     <quantity>7</quantity>
     <total>41,93</total>
   </product>
   <product ID="260">
-    <name>Frozen Berry Medley</name>
+    <name>Green Tea Matcha Powder</name>
     <price>59.99</price>
-    <slug>frozen-berry-medley</slug>
+    <slug>green-tea-matcha-powder</slug>
     <quantity>23</quantity>
     <total>1.379,77</total>
   </product>
@@ -1828,1670 +1828,1670 @@
     <total>19,95</total>
   </product>
   <product ID="262">
-    <name>Ripped Boyfriend Jeans</name>
+    <name>Frozen Berry Medley</name>
     <price>19.99</price>
-    <slug>ripped-boyfriend-jeans</slug>
+    <slug>frozen-berry-medley</slug>
     <quantity>100</quantity>
     <total>1.999,00</total>
   </product>
   <product ID="263">
-    <name>Portable Phone Charger</name>
+    <name>Ripped Boyfriend Jeans</name>
     <price>49.99</price>
-    <slug>portable-phone-charger</slug>
+    <slug>ripped-boyfriend-jeans</slug>
     <quantity>26</quantity>
     <total>1.299,74</total>
   </product>
   <product ID="264">
-    <name>Wall Calendar</name>
+    <name>Portable Phone Charger</name>
     <price>149.99</price>
-    <slug>wall-calendar</slug>
+    <slug>portable-phone-charger</slug>
     <quantity>21</quantity>
     <total>3.149,79</total>
   </product>
   <product ID="265">
-    <name>Personalized Keychain</name>
+    <name>Wall Calendar</name>
     <price>12.99</price>
-    <slug>personalized-keychain</slug>
+    <slug>wall-calendar</slug>
     <quantity>78</quantity>
     <total>1.013,22</total>
   </product>
   <product ID="266">
-    <name>Digital Thermostat</name>
+    <name>Personalized Keychain</name>
     <price>4.29</price>
-    <slug>digital-thermostat</slug>
+    <slug>personalized-keychain</slug>
     <quantity>19</quantity>
     <total>81,51</total>
   </product>
   <product ID="267">
-    <name>Smartphone Gimbal Stabilizer</name>
+    <name>Digital Thermostat</name>
     <price>29.99</price>
-    <slug>smartphone-gimbal-stabilizer</slug>
+    <slug>digital-thermostat</slug>
     <quantity>95</quantity>
     <total>2.849,05</total>
   </product>
   <product ID="268">
-    <name>Portable Air Compressor</name>
+    <name>Smartphone Gimbal Stabilizer</name>
     <price>29.99</price>
-    <slug>portable-air-compressor</slug>
+    <slug>smartphone-gimbal-stabilizer</slug>
     <quantity>59</quantity>
     <total>1.769,41</total>
   </product>
   <product ID="269">
-    <name>LED Flashing Pet Collar</name>
+    <name>Portable Air Compressor</name>
     <price>2.99</price>
-    <slug>led-flashing-pet-collar</slug>
+    <slug>portable-air-compressor</slug>
     <quantity>64</quantity>
     <total>191,36</total>
   </product>
   <product ID="270">
-    <name>Mini Projector for Smartphones</name>
+    <name>LED Flashing Pet Collar</name>
     <price>49.99</price>
-    <slug>mini-projector-for-smartphones</slug>
+    <slug>led-flashing-pet-collar</slug>
     <quantity>72</quantity>
     <total>3.599,28</total>
   </product>
   <product ID="271">
-    <name>Kids Tablet</name>
+    <name>Mini Projector for Smartphones</name>
     <price>3.49</price>
-    <slug>kids-tablet</slug>
+    <slug>mini-projector-for-smartphones</slug>
     <quantity>49</quantity>
     <total>171,01</total>
   </product>
   <product ID="272">
-    <name>Oven-Baked Chicken Tenders</name>
+    <name>Kids Tablet</name>
     <price>39.99</price>
-    <slug>oven-baked-chicken-tenders</slug>
+    <slug>kids-tablet</slug>
     <quantity>43</quantity>
     <total>1.719,57</total>
   </product>
   <product ID="273">
-    <name/>
+    <name>Oven-Baked Chicken Tenders</name>
     <price>17.99</price>
-    <slug/>
+    <slug>oven-baked-chicken-tenders</slug>
     <quantity>21</quantity>
     <total>377,79</total>
   </product>
   <product ID="274">
-    <name>Kids' Science Experiment Kit</name>
+    <name/>
     <price>49.99</price>
-    <slug>kids'-science-experiment-kit</slug>
+    <slug>quinoa-black-bean-salad</slug>
     <quantity>79</quantity>
     <total>3.949,21</total>
   </product>
   <product ID="275">
-    <name>Outdoor Camping Lantern</name>
+    <name>Kids' Science Experiment Kit</name>
     <price>3.19</price>
-    <slug>outdoor-camping-lantern</slug>
+    <slug>kids-science-experiment-kit</slug>
     <quantity>33</quantity>
     <total>105,27</total>
   </product>
   <product ID="276">
-    <name>Warm Wool Sweater</name>
+    <name>Outdoor Camping Lantern</name>
     <price>59.99</price>
-    <slug>warm-wool-sweater</slug>
+    <slug>outdoor-camping-lantern</slug>
     <quantity>97</quantity>
     <total>5.819,03</total>
   </product>
   <product ID="277">
-    <name>Bluetooth Sleep Headphones</name>
+    <name>Warm Wool Sweater</name>
     <price>7.99</price>
-    <slug>bluetooth-sleep-headphones</slug>
+    <slug>warm-wool-sweater</slug>
     <quantity>19</quantity>
     <total>151,81</total>
   </product>
   <product ID="278">
-    <name>Ergonomic Mouse Pad with Wrist Support</name>
+    <name>Bluetooth Sleep Headphones</name>
     <price>59.99</price>
-    <slug>ergonomic-mouse-pad-with-wrist-support</slug>
+    <slug>bluetooth-sleep-headphones</slug>
     <quantity>75</quantity>
     <total>4.499,25</total>
   </product>
   <product ID="279">
-    <name>Fridge Magnet Set</name>
+    <name>Ergonomic Mouse Pad with Wrist Support</name>
     <price>44.99</price>
-    <slug>fridge-magnet-set</slug>
+    <slug>ergonomic-mouse-pad-with-wrist-support</slug>
     <quantity>82</quantity>
     <total>3.689,18</total>
   </product>
   <product ID="280">
-    <name>Chocolate Hazelnut Spread</name>
+    <name>Fridge Magnet Set</name>
     <price>49.99</price>
-    <slug>chocolate-hazelnut-spread</slug>
+    <slug>fridge-magnet-set</slug>
     <quantity>23</quantity>
     <total>1.149,77</total>
   </product>
   <product ID="281">
-    <name>Coconut Chia Pudding</name>
+    <name>Chocolate Hazelnut Spread</name>
     <price>39.99</price>
-    <slug>coconut-chia-pudding</slug>
+    <slug>chocolate-hazelnut-spread</slug>
     <quantity>68</quantity>
     <total>2.719,32</total>
   </product>
   <product ID="282">
-    <name>Sliced Strawberries</name>
+    <name>Coconut Chia Pudding</name>
     <price>34.99</price>
-    <slug>sliced-strawberries</slug>
+    <slug>coconut-chia-pudding</slug>
     <quantity>20</quantity>
     <total>699,80</total>
   </product>
   <product ID="283">
-    <name>Athletic Compression Tights</name>
+    <name>Sliced Strawberries</name>
     <price>3.29</price>
-    <slug>athletic-compression-tights</slug>
+    <slug>sliced-strawberries</slug>
     <quantity>71</quantity>
     <total>233,59</total>
   </product>
   <product ID="284">
-    <name>Vegan Mayonnaise</name>
+    <name>Athletic Compression Tights</name>
     <price>29.99</price>
-    <slug>vegan-mayonnaise</slug>
+    <slug>athletic-compression-tights</slug>
     <quantity>36</quantity>
     <total>1.079,64</total>
   </product>
   <product ID="285">
-    <name>Greek Yogurt Parfait</name>
+    <name>Vegan Mayonnaise</name>
     <price>4.99</price>
-    <slug>greek-yogurt-parfait</slug>
+    <slug>vegan-mayonnaise</slug>
     <quantity>94</quantity>
     <total>469,06</total>
   </product>
   <product ID="286">
-    <name>Car Trash Can</name>
+    <name>Greek Yogurt Parfait</name>
     <price>18.99</price>
-    <slug>car-trash-can</slug>
+    <slug>greek-yogurt-parfait</slug>
     <quantity>83</quantity>
     <total>1.576,17</total>
   </product>
   <product ID="287">
-    <name>Chic Jumpsuit</name>
+    <name>Car Trash Can</name>
     <price>149.99</price>
-    <slug>chic-jumpsuit</slug>
+    <slug>car-trash-can</slug>
     <quantity>12</quantity>
     <total>1.799,88</total>
   </product>
   <product ID="288">
-    <name>Smartphone Car Mount with Wireless Charging</name>
+    <name>Chic Jumpsuit</name>
     <price>129.99</price>
-    <slug>smartphone-car-mount-with-wireless-charging</slug>
+    <slug>chic-jumpsuit</slug>
     <quantity>9</quantity>
     <total>1.169,91</total>
   </product>
   <product ID="289">
-    <name>Wine Glasses</name>
+    <name>Smartphone Car Mount with Wireless Charging</name>
     <price>19.99</price>
-    <slug>wine-glasses</slug>
+    <slug>smartphone-car-mount-with-wireless-charging</slug>
     <quantity>36</quantity>
     <total>719,64</total>
   </product>
   <product ID="290">
-    <name>LED Strip Lights</name>
+    <name>Wine Glasses</name>
     <price>2.49</price>
-    <slug>led-strip-lights</slug>
+    <slug>wine-glasses</slug>
     <quantity>44</quantity>
     <total>109,56</total>
   </product>
   <product ID="291">
-    <name>Creamy Spinach Dip</name>
+    <name>LED Strip Lights</name>
     <price>6.29</price>
-    <slug>creamy-spinach-dip</slug>
+    <slug>led-strip-lights</slug>
     <quantity>70</quantity>
     <total>440,30</total>
   </product>
   <product ID="292">
-    <name>Organic Honeycrisp Apples</name>
+    <name>Creamy Spinach Dip</name>
     <price>15.99</price>
-    <slug>organic-honeycrisp-apples</slug>
+    <slug>creamy-spinach-dip</slug>
     <quantity>77</quantity>
     <total>1.231,23</total>
   </product>
   <product ID="293">
-    <name>Essential White Button-Up</name>
+    <name>Organic Honeycrisp Apples</name>
     <price>199.99</price>
-    <slug>essential-white-button-up</slug>
+    <slug>organic-honeycrisp-apples</slug>
     <quantity>15</quantity>
     <total>2.999,85</total>
   </product>
   <product ID="294">
-    <name>Portable Campfire</name>
+    <name>Essential White Button-Up</name>
     <price>24.99</price>
-    <slug>portable-campfire</slug>
+    <slug>essential-white-button-up</slug>
     <quantity>98</quantity>
     <total>2.449,02</total>
   </product>
   <product ID="295">
-    <name>Olive Oil</name>
+    <name>Portable Campfire</name>
     <price>2.49</price>
-    <slug>olive-oil</slug>
+    <slug>portable-campfire</slug>
     <quantity>70</quantity>
     <total>174,30</total>
   </product>
   <product ID="296">
-    <name>Caramelized Onion Dip</name>
+    <name>Olive Oil</name>
     <price>24.99</price>
-    <slug>caramelized-onion-dip</slug>
+    <slug>olive-oil</slug>
     <quantity>50</quantity>
     <total>1.249,50</total>
   </product>
   <product ID="297">
-    <name>Maple Syrup</name>
+    <name>Caramelized Onion Dip</name>
     <price>9.99</price>
-    <slug>maple-syrup</slug>
+    <slug>caramelized-onion-dip</slug>
     <quantity>78</quantity>
     <total>779,22</total>
   </product>
   <product ID="298">
-    <name>Apricot Jam</name>
+    <name>Maple Syrup</name>
     <price>2.29</price>
-    <slug>apricot-jam</slug>
+    <slug>maple-syrup</slug>
     <quantity>60</quantity>
     <total>137,40</total>
   </product>
   <product ID="299">
-    <name>Handmade Soap Making Kit</name>
+    <name>Apricot Jam</name>
     <price>8.99</price>
-    <slug>handmade-soap-making-kit</slug>
+    <slug>apricot-jam</slug>
     <quantity>55</quantity>
     <total>494,45</total>
   </product>
   <product ID="300">
-    <name>Yoga Blocks</name>
+    <name>Handmade Soap Making Kit</name>
     <price>39.99</price>
-    <slug>yoga-blocks</slug>
+    <slug>handmade-soap-making-kit</slug>
     <quantity>55</quantity>
     <total>2.199,45</total>
   </product>
   <product ID="301">
-    <name>Snack Container Set</name>
+    <name>Yoga Blocks</name>
     <price>249.99</price>
-    <slug>snack-container-set</slug>
+    <slug>yoga-blocks</slug>
     <quantity>75</quantity>
     <total>18.749,25</total>
   </product>
   <product ID="302">
-    <name>Eco-Friendly Notepad</name>
+    <name>Snack Container Set</name>
     <price>1.99</price>
-    <slug>eco-friendly-notepad</slug>
+    <slug>snack-container-set</slug>
     <quantity>24</quantity>
     <total>47,76</total>
   </product>
   <product ID="303">
-    <name>LED Christmas Tree Lights</name>
+    <name>Eco-Friendly Notepad</name>
     <price>29.99</price>
-    <slug>led-christmas-tree-lights</slug>
+    <slug>eco-friendly-notepad</slug>
     <quantity>38</quantity>
     <total>1.139,62</total>
   </product>
   <product ID="304">
-    <name>Carrot Sticks</name>
+    <name>LED Christmas Tree Lights</name>
     <price>34.99</price>
-    <slug>carrot-sticks</slug>
+    <slug>led-christmas-tree-lights</slug>
     <quantity>84</quantity>
     <total>2.939,16</total>
   </product>
   <product ID="305">
-    <name>Italian Marinara Sauce</name>
+    <name>Carrot Sticks</name>
     <price>29.99</price>
-    <slug>italian-marinara-sauce</slug>
+    <slug>carrot-sticks</slug>
     <quantity>91</quantity>
     <total>2.729,09</total>
   </product>
   <product ID="306">
-    <name>Mediterranean Olives</name>
+    <name>Italian Marinara Sauce</name>
     <price>6.49</price>
-    <slug>mediterranean-olives</slug>
+    <slug>italian-marinara-sauce</slug>
     <quantity>4</quantity>
     <total>25,96</total>
   </product>
   <product ID="307">
-    <name>Bodyweight Resistance Bands</name>
+    <name>Mediterranean Olives</name>
     <price>24.99</price>
-    <slug>bodyweight-resistance-bands</slug>
+    <slug>mediterranean-olives</slug>
     <quantity>12</quantity>
     <total>299,88</total>
   </product>
   <product ID="308">
-    <name>Maple Glazed Carrots</name>
+    <name>Bodyweight Resistance Bands</name>
     <price>5.99</price>
-    <slug>maple-glazed-carrots</slug>
+    <slug>bodyweight-resistance-bands</slug>
     <quantity>11</quantity>
     <total>65,89</total>
   </product>
   <product ID="309">
-    <name>Chili Powder</name>
+    <name>Maple Glazed Carrots</name>
     <price>2.99</price>
-    <slug>chili-powder</slug>
+    <slug>maple-glazed-carrots</slug>
     <quantity>80</quantity>
     <total>239,20</total>
   </product>
   <product ID="310">
-    <name>Instant Camera</name>
+    <name>Chili Powder</name>
     <price>8.49</price>
-    <slug>instant-camera</slug>
+    <slug>chili-powder</slug>
     <quantity>86</quantity>
     <total>730,14</total>
   </product>
   <product ID="311">
-    <name>Nail Polish Set</name>
+    <name>Instant Camera</name>
     <price>14.99</price>
-    <slug>nail-polish-set</slug>
+    <slug>instant-camera</slug>
     <quantity>68</quantity>
     <total>1.019,32</total>
   </product>
   <product ID="312">
-    <name>Organic Coconut Sugar</name>
+    <name>Nail Polish Set</name>
     <price>29.99</price>
-    <slug>organic-coconut-sugar</slug>
+    <slug>nail-polish-set</slug>
     <quantity>95</quantity>
     <total>2.849,05</total>
   </product>
   <product ID="313">
-    <name>Nut Butter Cups</name>
+    <name>Organic Coconut Sugar</name>
     <price>3.29</price>
-    <slug>nut-butter-cups</slug>
+    <slug>organic-coconut-sugar</slug>
     <quantity>27</quantity>
     <total>88,83</total>
   </product>
   <product ID="314">
-    <name>Foam Muscle Roller</name>
+    <name>Nut Butter Cups</name>
     <price>6.49</price>
-    <slug>foam-muscle-roller</slug>
+    <slug>nut-butter-cups</slug>
     <quantity>7</quantity>
     <total>45,43</total>
   </product>
   <product ID="315">
-    <name>Feta Cheese</name>
+    <name>Foam Muscle Roller</name>
     <price>49.99</price>
-    <slug>feta-cheese</slug>
+    <slug>foam-muscle-roller</slug>
     <quantity>41</quantity>
     <total>2.049,59</total>
   </product>
   <product ID="316">
-    <name>Smartphone Projector</name>
+    <name>Feta Cheese</name>
     <price>9.99</price>
-    <slug>smartphone-projector</slug>
+    <slug>feta-cheese</slug>
     <quantity>12</quantity>
     <total>119,88</total>
   </product>
   <product ID="317">
-    <name>Vegetable Sushi Rolls</name>
+    <name>Smartphone Projector</name>
     <price>12.99</price>
-    <slug>vegetable-sushi-rolls</slug>
+    <slug>smartphone-projector</slug>
     <quantity>6</quantity>
     <total>77,94</total>
   </product>
   <product ID="318">
-    <name>Basic V-Neck T-Shirt</name>
+    <name>Vegetable Sushi Rolls</name>
     <price>4.29</price>
-    <slug>basic-v-neck-t-shirt</slug>
+    <slug>vegetable-sushi-rolls</slug>
     <quantity>18</quantity>
     <total>77,22</total>
   </product>
   <product ID="319">
-    <name>Silicone Wine Glasses</name>
+    <name>Basic V-Neck T-Shirt</name>
     <price>24.99</price>
-    <slug>silicone-wine-glasses</slug>
+    <slug>basic-v-neck-t-shirt</slug>
     <quantity>27</quantity>
     <total>674,73</total>
   </product>
   <product ID="320">
-    <name>DIY Lip Balm Kit</name>
+    <name>Silicone Wine Glasses</name>
     <price>3.99</price>
-    <slug>diy-lip-balm-kit</slug>
+    <slug>silicone-wine-glasses</slug>
     <quantity>87</quantity>
     <total>347,13</total>
   </product>
   <product ID="321">
-    <name>Wireless Game Controller</name>
+    <name>DIY Lip Balm Kit</name>
     <price>2.79</price>
-    <slug>wireless-game-controller</slug>
+    <slug>diy-lip-balm-kit</slug>
     <quantity>15</quantity>
     <total>41,85</total>
   </product>
   <product ID="322">
-    <name>Honey Mustard Chicken Breasts</name>
+    <name>Wireless Game Controller</name>
     <price>4.99</price>
-    <slug>honey-mustard-chicken-breasts</slug>
+    <slug>wireless-game-controller</slug>
     <quantity>22</quantity>
     <total>109,78</total>
   </product>
   <product ID="323">
-    <name>Shower Curtain Hooks</name>
+    <name>Honey Mustard Chicken Breasts</name>
     <price>99.99</price>
-    <slug>shower-curtain-hooks</slug>
+    <slug>honey-mustard-chicken-breasts</slug>
     <quantity>40</quantity>
     <total>3.999,60</total>
   </product>
   <product ID="324">
-    <name>Self-Watering Planters</name>
+    <name>Shower Curtain Hooks</name>
     <price>24.99</price>
-    <slug>self-watering-planters</slug>
+    <slug>shower-curtain-hooks</slug>
     <quantity>61</quantity>
     <total>1.524,39</total>
   </product>
   <product ID="325">
-    <name>Italian Breadsticks</name>
+    <name>Self-Watering Planters</name>
     <price>89.99</price>
-    <slug>italian-breadsticks</slug>
+    <slug>self-watering-planters</slug>
     <quantity>42</quantity>
     <total>3.779,58</total>
   </product>
   <product ID="326">
-    <name>Smoked Salmon</name>
+    <name>Italian Breadsticks</name>
     <price>12.99</price>
-    <slug>smoked-salmon</slug>
+    <slug>italian-breadsticks</slug>
     <quantity>40</quantity>
     <total>519,60</total>
   </product>
   <product ID="327">
-    <name>Jalapeño Cornbread</name>
+    <name>Smoked Salmon</name>
     <price>1.29</price>
-    <slug>jalape~no-cornbread</slug>
+    <slug>smoked-salmon</slug>
     <quantity>94</quantity>
     <total>121,26</total>
   </product>
   <product ID="328">
-    <name>Mango Salsa</name>
+    <name>Jalapeño Cornbread</name>
     <price>299.99</price>
-    <slug>mango-salsa</slug>
+    <slug>jalape-no-cornbread</slug>
     <quantity>97</quantity>
     <total>29.099,03</total>
   </product>
   <product ID="329">
-    <name>Electric Skillet</name>
+    <name>Mango Salsa</name>
     <price>44.99</price>
-    <slug>electric-skillet</slug>
+    <slug>mango-salsa</slug>
     <quantity>97</quantity>
     <total>4.364,03</total>
   </product>
   <product ID="330">
-    <name>Pumpkin Spice Coffee</name>
+    <name>Electric Skillet</name>
     <price>5.99</price>
-    <slug>pumpkin-spice-coffee</slug>
+    <slug>electric-skillet</slug>
     <quantity>61</quantity>
     <total>365,39</total>
   </product>
   <product ID="331">
-    <name>Asian Stir-Fry Vegetables</name>
+    <name>Pumpkin Spice Coffee</name>
     <price>49.95</price>
-    <slug>asian-stir-fry-vegetables</slug>
+    <slug>pumpkin-spice-coffee</slug>
     <quantity>63</quantity>
     <total>3.146,85</total>
   </product>
   <product ID="332">
-    <name>Fitness Resistance Bands</name>
+    <name>Asian Stir-Fry Vegetables</name>
     <price>4.29</price>
-    <slug>fitness-resistance-bands</slug>
+    <slug>asian-stir-fry-vegetables</slug>
     <quantity>52</quantity>
     <total>223,08</total>
   </product>
   <product ID="333">
-    <name>Organic Quinoa Salad</name>
+    <name>Fitness Resistance Bands</name>
     <price>12.99</price>
-    <slug>organic-quinoa-salad</slug>
+    <slug>fitness-resistance-bands</slug>
     <quantity>9</quantity>
     <total>116,91</total>
   </product>
   <product ID="334">
-    <name>Travel Shoe Bags Set</name>
+    <name>Organic Quinoa Salad</name>
     <price>129.99</price>
-    <slug>travel-shoe-bags-set</slug>
+    <slug>organic-quinoa-salad</slug>
     <quantity>65</quantity>
     <total>8.449,35</total>
   </product>
   <product ID="335">
-    <name>Men's Waterproof Hiking Boots</name>
+    <name>Travel Shoe Bags Set</name>
     <price>4.49</price>
-    <slug>men's-waterproof-hiking-boots</slug>
+    <slug>travel-shoe-bags-set</slug>
     <quantity>80</quantity>
     <total>359,20</total>
   </product>
   <product ID="336">
-    <name>Wireless Induction Charger</name>
+    <name>Men's Waterproof Hiking Boots</name>
     <price>249.99</price>
-    <slug>wireless-induction-charger</slug>
+    <slug>men-s-waterproof-hiking-boots</slug>
     <quantity>75</quantity>
     <total>18.749,25</total>
   </product>
   <product ID="337">
-    <name>Travel Pillow</name>
+    <name>Wireless Induction Charger</name>
     <price>3.99</price>
-    <slug>travel-pillow</slug>
+    <slug>wireless-induction-charger</slug>
     <quantity>92</quantity>
     <total>367,08</total>
   </product>
   <product ID="338">
-    <name>Repair Tool Set for Home Improvement</name>
+    <name>Travel Pillow</name>
     <price>7.99</price>
-    <slug>repair-tool-set-for-home-improvement</slug>
+    <slug>travel-pillow</slug>
     <quantity>90</quantity>
     <total>719,10</total>
   </product>
   <product ID="339">
-    <name>Ice Cream Scoop</name>
+    <name>Repair Tool Set for Home Improvement</name>
     <price>14.99</price>
-    <slug>ice-cream-scoop</slug>
+    <slug>repair-tool-set-for-home-improvement</slug>
     <quantity>13</quantity>
     <total>194,87</total>
   </product>
   <product ID="340">
-    <name>Waterproof Rain Boots</name>
+    <name>Ice Cream Scoop</name>
     <price>34.99</price>
-    <slug>waterproof-rain-boots</slug>
+    <slug>ice-cream-scoop</slug>
     <quantity>90</quantity>
     <total>3.149,10</total>
   </product>
   <product ID="341">
-    <name>Pet Bed</name>
+    <name>Waterproof Rain Boots</name>
     <price>22.99</price>
-    <slug>pet-bed</slug>
+    <slug>waterproof-rain-boots</slug>
     <quantity>95</quantity>
     <total>2.184,05</total>
   </product>
   <product ID="342">
-    <name>Rustic Italian Breads</name>
+    <name>Pet Bed</name>
     <price>5.99</price>
-    <slug>rustic-italian-breads</slug>
+    <slug>pet-bed</slug>
     <quantity>72</quantity>
     <total>431,28</total>
   </product>
   <product ID="343">
-    <name>Pecan Pie Filling</name>
+    <name>Rustic Italian Breads</name>
     <price>5.99</price>
-    <slug>pecan-pie-filling</slug>
+    <slug>rustic-italian-breads</slug>
     <quantity>70</quantity>
     <total>419,30</total>
   </product>
   <product ID="344">
-    <name>Digital Alarm Clock</name>
+    <name>Pecan Pie Filling</name>
     <price>18.99</price>
-    <slug>digital-alarm-clock</slug>
+    <slug>pecan-pie-filling</slug>
     <quantity>54</quantity>
     <total>1.025,46</total>
   </product>
   <product ID="345">
-    <name>Mini Pretzels</name>
+    <name>Digital Alarm Clock</name>
     <price>1.79</price>
-    <slug>mini-pretzels</slug>
+    <slug>digital-alarm-clock</slug>
     <quantity>36</quantity>
     <total>64,44</total>
   </product>
   <product ID="346">
-    <name>Maple Bacon Potato Chips</name>
+    <name>Mini Pretzels</name>
     <price>2.49</price>
-    <slug>maple-bacon-potato-chips</slug>
+    <slug>mini-pretzels</slug>
     <quantity>16</quantity>
     <total>39,84</total>
   </product>
   <product ID="347">
-    <name>Gardening Gloves with Claws</name>
+    <name>Maple Bacon Potato Chips</name>
     <price>1.5</price>
-    <slug>gardening-gloves-with-claws</slug>
+    <slug>maple-bacon-potato-chips</slug>
     <quantity>40</quantity>
     <total>60,00</total>
   </product>
   <product ID="348">
-    <name>Water Bottle</name>
+    <name>Gardening Gloves with Claws</name>
     <price>5.49</price>
-    <slug>water-bottle</slug>
+    <slug>gardening-gloves-with-claws</slug>
     <quantity>88</quantity>
     <total>483,12</total>
   </product>
   <product ID="349">
-    <name>Electric Screwdriver</name>
+    <name>Water Bottle</name>
     <price>79.99</price>
-    <slug>electric-screwdriver</slug>
+    <slug>water-bottle</slug>
     <quantity>27</quantity>
     <total>2.159,73</total>
   </product>
   <product ID="350">
-    <name>Crispy Tofu Bites</name>
+    <name>Electric Screwdriver</name>
     <price>2.49</price>
-    <slug>crispy-tofu-bites</slug>
+    <slug>electric-screwdriver</slug>
     <quantity>96</quantity>
     <total>239,04</total>
   </product>
   <product ID="351">
-    <name>Spinach and Cheese Quiche</name>
+    <name>Crispy Tofu Bites</name>
     <price>3.39</price>
-    <slug>spinach-and-cheese-quiche</slug>
+    <slug>crispy-tofu-bites</slug>
     <quantity>10</quantity>
     <total>33,90</total>
   </product>
   <product ID="352">
-    <name>Rice Pilaf Mix</name>
+    <name>Spinach and Cheese Quiche</name>
     <price>49.99</price>
-    <slug>rice-pilaf-mix</slug>
+    <slug>spinach-and-cheese-quiche</slug>
     <quantity>20</quantity>
     <total>999,80</total>
   </product>
   <product ID="353">
-    <name>Glass Water Bottle</name>
+    <name>Rice Pilaf Mix</name>
     <price>12.99</price>
-    <slug>glass-water-bottle</slug>
+    <slug>rice-pilaf-mix</slug>
     <quantity>28</quantity>
     <total>363,72</total>
   </product>
   <product ID="354">
-    <name>Tortilla Chips</name>
+    <name>Glass Water Bottle</name>
     <price>7.99</price>
-    <slug>tortilla-chips</slug>
+    <slug>glass-water-bottle</slug>
     <quantity>46</quantity>
     <total>367,54</total>
   </product>
   <product ID="355">
-    <name>Soft Plush Throw Blanket</name>
+    <name>Tortilla Chips</name>
     <price>39.99</price>
-    <slug>soft-plush-throw-blanket</slug>
+    <slug>tortilla-chips</slug>
     <quantity>95</quantity>
     <total>3.799,05</total>
   </product>
   <product ID="356">
-    <name>Sculpting Kit</name>
+    <name>Soft Plush Throw Blanket</name>
     <price>8.49</price>
-    <slug>sculpting-kit</slug>
+    <slug>soft-plush-throw-blanket</slug>
     <quantity>68</quantity>
     <total>577,32</total>
   </product>
   <product ID="357">
-    <name>Organic Fruit Salad</name>
+    <name>Sculpting Kit</name>
     <price>3.29</price>
-    <slug>organic-fruit-salad</slug>
+    <slug>sculpting-kit</slug>
     <quantity>33</quantity>
     <total>108,57</total>
   </product>
   <product ID="358">
-    <name>Cranberry Almond Cookies</name>
+    <name>Organic Fruit Salad</name>
     <price>1.99</price>
-    <slug>cranberry-almond-cookies</slug>
+    <slug>organic-fruit-salad</slug>
     <quantity>59</quantity>
     <total>117,41</total>
   </product>
   <product ID="359">
-    <name>Pet Nail Clipper</name>
+    <name>Cranberry Almond Cookies</name>
     <price>1.89</price>
-    <slug>pet-nail-clipper</slug>
+    <slug>cranberry-almond-cookies</slug>
     <quantity>2</quantity>
     <total>3,78</total>
   </product>
   <product ID="360">
-    <name>Portable Hammock Swing</name>
+    <name>Pet Nail Clipper</name>
     <price>29.99</price>
-    <slug>portable-hammock-swing</slug>
+    <slug>pet-nail-clipper</slug>
     <quantity>27</quantity>
     <total>809,73</total>
   </product>
   <product ID="361">
-    <name>Foam Roller for Muscle Recovery</name>
+    <name>Portable Hammock Swing</name>
     <price>99.99</price>
-    <slug>foam-roller-for-muscle-recovery</slug>
+    <slug>portable-hammock-swing</slug>
     <quantity>94</quantity>
     <total>9.399,06</total>
   </product>
   <product ID="362">
-    <name>Hiking Boots</name>
+    <name>Foam Roller for Muscle Recovery</name>
     <price>79.99</price>
-    <slug>hiking-boots</slug>
+    <slug>foam-roller-for-muscle-recovery</slug>
     <quantity>26</quantity>
     <total>2.079,74</total>
   </product>
   <product ID="363">
-    <name>Fitness Mat</name>
+    <name>Hiking Boots</name>
     <price>7.99</price>
-    <slug>fitness-mat</slug>
+    <slug>hiking-boots</slug>
     <quantity>90</quantity>
     <total>719,10</total>
   </product>
   <product ID="364">
-    <name>Cinnamon Spiced Almonds</name>
+    <name>Fitness Mat</name>
     <price>4.89</price>
-    <slug>cinnamon-spiced-almonds</slug>
+    <slug>fitness-mat</slug>
     <quantity>97</quantity>
     <total>474,33</total>
   </product>
   <product ID="365">
-    <name>Almond Milk Yogurt</name>
+    <name>Cinnamon Spiced Almonds</name>
     <price>3.49</price>
-    <slug>almond-milk-yogurt</slug>
+    <slug>cinnamon-spiced-almonds</slug>
     <quantity>76</quantity>
     <total>265,24</total>
   </product>
   <product ID="366">
-    <name>Kids' STEM Robotics Kit</name>
+    <name>Almond Milk Yogurt</name>
     <price>12.99</price>
-    <slug>kids'-stem-robotics-kit</slug>
+    <slug>almond-milk-yogurt</slug>
     <quantity>79</quantity>
     <total>1.026,21</total>
   </product>
   <product ID="367">
-    <name>Whipped Cream Cheese</name>
+    <name>Kids' STEM Robotics Kit</name>
     <price>89.99</price>
-    <slug>whipped-cream-cheese</slug>
+    <slug>kids-stem-robotics-kit</slug>
     <quantity>88</quantity>
     <total>7.919,12</total>
   </product>
   <product ID="368">
-    <name>Garlic Butter Sauce</name>
+    <name>Whipped Cream Cheese</name>
     <price>5.99</price>
-    <slug>garlic-butter-sauce</slug>
+    <slug>whipped-cream-cheese</slug>
     <quantity>98</quantity>
     <total>587,02</total>
   </product>
   <product ID="369">
-    <name>Gardening Fairy Figurines</name>
+    <name>Garlic Butter Sauce</name>
     <price>149.99</price>
-    <slug>gardening-fairy-figurines</slug>
+    <slug>garlic-butter-sauce</slug>
     <quantity>61</quantity>
     <total>9.149,39</total>
   </product>
   <product ID="370">
-    <name>Over-Ear Headphones</name>
+    <name>Gardening Fairy Figurines</name>
     <price>22.99</price>
-    <slug>over-ear-headphones</slug>
+    <slug>gardening-fairy-figurines</slug>
     <quantity>27</quantity>
     <total>620,73</total>
   </product>
   <product ID="371">
-    <name>Dog Frisbee Toy</name>
+    <name>Over-Ear Headphones</name>
     <price>4.29</price>
-    <slug>dog-frisbee-toy</slug>
+    <slug>over-ear-headphones</slug>
     <quantity>11</quantity>
     <total>47,19</total>
   </product>
   <product ID="372">
-    <name>Peanut Butter Banana Smoothie Mix</name>
+    <name>Dog Frisbee Toy</name>
     <price>39.99</price>
-    <slug>peanut-butter-banana-smoothie-mix</slug>
+    <slug>dog-frisbee-toy</slug>
     <quantity>10</quantity>
     <total>399,90</total>
   </product>
   <product ID="373">
-    <name>Electric Wine Opener</name>
+    <name>Peanut Butter Banana Smoothie Mix</name>
     <price>3.99</price>
-    <slug>electric-wine-opener</slug>
+    <slug>peanut-butter-banana-smoothie-mix</slug>
     <quantity>82</quantity>
     <total>327,18</total>
   </product>
   <product ID="374">
-    <name>Italian Sausage and Peppers</name>
+    <name>Electric Wine Opener</name>
     <price>7.99</price>
-    <slug>italian-sausage-and-peppers</slug>
+    <slug>electric-wine-opener</slug>
     <quantity>1</quantity>
     <total>7,99</total>
   </product>
   <product ID="375">
-    <name>Camping Tarp</name>
+    <name>Italian Sausage and Peppers</name>
     <price>3.59</price>
-    <slug>camping-tarp</slug>
+    <slug>italian-sausage-and-peppers</slug>
     <quantity>69</quantity>
     <total>247,71</total>
   </product>
   <product ID="376">
-    <name>Pet Hair Vacuum Cleaner Attachment</name>
+    <name>Camping Tarp</name>
     <price>49.99</price>
-    <slug>pet-hair-vacuum-cleaner-attachment</slug>
+    <slug>camping-tarp</slug>
     <quantity>23</quantity>
     <total>1.149,77</total>
   </product>
   <product ID="377">
-    <name>Chunky Knit Sweater</name>
+    <name>Pet Hair Vacuum Cleaner Attachment</name>
     <price>3.99</price>
-    <slug>chunky-knit-sweater</slug>
+    <slug>pet-hair-vacuum-cleaner-attachment</slug>
     <quantity>28</quantity>
     <total>111,72</total>
   </product>
   <product ID="378">
-    <name>Sweet Chili Thai Sauce</name>
+    <name>Chunky Knit Sweater</name>
     <price>29.99</price>
-    <slug>sweet-chili-thai-sauce</slug>
+    <slug>chunky-knit-sweater</slug>
     <quantity>73</quantity>
     <total>2.189,27</total>
   </product>
   <product ID="379">
-    <name>Classic Black Dress</name>
+    <name>Sweet Chili Thai Sauce</name>
     <price>5.99</price>
-    <slug>classic-black-dress</slug>
+    <slug>sweet-chili-thai-sauce</slug>
     <quantity>78</quantity>
     <total>467,22</total>
   </product>
   <product ID="380">
-    <name>Set of Decorative Storage Bins</name>
+    <name>Classic Black Dress</name>
     <price>89.99</price>
-    <slug>set-of-decorative-storage-bins</slug>
+    <slug>classic-black-dress</slug>
     <quantity>77</quantity>
     <total>6.929,23</total>
   </product>
   <product ID="381">
-    <name>Gaming Mousepad</name>
+    <name>Set of Decorative Storage Bins</name>
     <price>4.99</price>
-    <slug>gaming-mousepad</slug>
+    <slug>set-of-decorative-storage-bins</slug>
     <quantity>10</quantity>
     <total>49,90</total>
   </product>
   <product ID="382">
-    <name>Smart Thermos</name>
+    <name>Gaming Mousepad</name>
     <price>5.99</price>
-    <slug>smart-thermos</slug>
+    <slug>gaming-mousepad</slug>
     <quantity>91</quantity>
     <total>545,09</total>
   </product>
   <product ID="383">
-    <name>Plant Growing Kit</name>
+    <name>Smart Thermos</name>
     <price>49.99</price>
-    <slug>plant-growing-kit</slug>
+    <slug>smart-thermos</slug>
     <quantity>65</quantity>
     <total>3.249,35</total>
   </product>
   <product ID="384">
-    <name>Vegetarian Stuffed Peppers</name>
+    <name>Plant Growing Kit</name>
     <price>3.99</price>
-    <slug>vegetarian-stuffed-peppers</slug>
+    <slug>plant-growing-kit</slug>
     <quantity>88</quantity>
     <total>351,12</total>
   </product>
   <product ID="385">
-    <name>Blackberry Jam</name>
+    <name>Vegetarian Stuffed Peppers</name>
     <price>89.99</price>
-    <slug>blackberry-jam</slug>
+    <slug>vegetarian-stuffed-peppers</slug>
     <quantity>13</quantity>
     <total>1.169,87</total>
   </product>
   <product ID="386">
-    <name>Coconut Cream Pie</name>
+    <name>Blackberry Jam</name>
     <price>299.99</price>
-    <slug>coconut-cream-pie</slug>
+    <slug>blackberry-jam</slug>
     <quantity>86</quantity>
     <total>25.799,14</total>
   </product>
   <product ID="387">
-    <name>Wooden Toy Train Set</name>
+    <name>Coconut Cream Pie</name>
     <price>49.99</price>
-    <slug>wooden-toy-train-set</slug>
+    <slug>coconut-cream-pie</slug>
     <quantity>52</quantity>
     <total>2.599,48</total>
   </product>
   <product ID="388">
-    <name>Honey BBQ Ribs</name>
+    <name>Wooden Toy Train Set</name>
     <price>5.29</price>
-    <slug>honey-bbq-ribs</slug>
+    <slug>wooden-toy-train-set</slug>
     <quantity>100</quantity>
     <total>529,00</total>
   </product>
   <product ID="389">
-    <name>Non-Toxic Crayons for Kids</name>
+    <name>Honey BBQ Ribs</name>
     <price>34.99</price>
-    <slug>non-toxic-crayons-for-kids</slug>
+    <slug>honey-bbq-ribs</slug>
     <quantity>32</quantity>
     <total>1.119,68</total>
   </product>
   <product ID="390">
-    <name>Savory Trail Mix</name>
+    <name>Non-Toxic Crayons for Kids</name>
     <price>349.99</price>
-    <slug>savory-trail-mix</slug>
+    <slug>non-toxic-crayons-for-kids</slug>
     <quantity>17</quantity>
     <total>5.949,83</total>
   </product>
   <product ID="391">
-    <name>Lemon Garlic Shrimp</name>
+    <name>Savory Trail Mix</name>
     <price>3.59</price>
-    <slug>lemon-garlic-shrimp</slug>
+    <slug>savory-trail-mix</slug>
     <quantity>95</quantity>
     <total>341,05</total>
   </product>
   <product ID="392">
-    <name>Wall Planner</name>
+    <name>Lemon Garlic Shrimp</name>
     <price>99.99</price>
-    <slug>wall-planner</slug>
+    <slug>lemon-garlic-shrimp</slug>
     <quantity>41</quantity>
     <total>4.099,59</total>
   </product>
   <product ID="393">
-    <name>Summer Tank Dress</name>
+    <name>Wall Planner</name>
     <price>19.99</price>
-    <slug>summer-tank-dress</slug>
+    <slug>wall-planner</slug>
     <quantity>32</quantity>
     <total>639,68</total>
   </product>
   <product ID="394">
-    <name>Electric Griddle with Removable Plates</name>
+    <name>Summer Tank Dress</name>
     <price>79.99</price>
-    <slug>electric-griddle-with-removable-plates</slug>
+    <slug>summer-tank-dress</slug>
     <quantity>84</quantity>
     <total>6.719,16</total>
   </product>
   <product ID="395">
-    <name>Puffed Rice Cake</name>
+    <name>Electric Griddle with Removable Plates</name>
     <price>19.99</price>
-    <slug>puffed-rice-cake</slug>
+    <slug>electric-griddle-with-removable-plates</slug>
     <quantity>53</quantity>
     <total>1.059,47</total>
   </product>
   <product ID="396">
-    <name>Portable SSD</name>
+    <name>Puffed Rice Cake</name>
     <price>2.49</price>
-    <slug>portable-ssd</slug>
+    <slug>puffed-rice-cake</slug>
     <quantity>55</quantity>
     <total>136,95</total>
   </product>
   <product ID="397">
-    <name>Water Bottle with Built-in Fruit Infuser</name>
+    <name>Portable SSD</name>
     <price>4.99</price>
-    <slug>water-bottle-with-built-in-fruit-infuser</slug>
+    <slug>portable-ssd</slug>
     <quantity>52</quantity>
     <total>259,48</total>
   </product>
   <product ID="398">
-    <name>Oats</name>
+    <name>Water Bottle with Built-in Fruit Infuser</name>
     <price>25.99</price>
-    <slug>oats</slug>
+    <slug>water-bottle-with-built-in-fruit-infuser</slug>
     <quantity>98</quantity>
     <total>2.547,02</total>
   </product>
   <product ID="399">
-    <name>Wireless Earbuds Case</name>
+    <name>Oats</name>
     <price>39.99</price>
-    <slug>wireless-earbuds-case</slug>
+    <slug>oats</slug>
     <quantity>82</quantity>
     <total>3.279,18</total>
   </product>
   <product ID="400">
-    <name>Adjustable Standing Desk</name>
+    <name>Wireless Earbuds Case</name>
     <price>2.99</price>
-    <slug>adjustable-standing-desk</slug>
+    <slug>wireless-earbuds-case</slug>
     <quantity>81</quantity>
     <total>242,19</total>
   </product>
   <product ID="401">
-    <name>Reflective Safety Vest</name>
+    <name>Adjustable Standing Desk</name>
     <price>24.99</price>
-    <slug>reflective-safety-vest</slug>
+    <slug>adjustable-standing-desk</slug>
     <quantity>23</quantity>
     <total>574,77</total>
   </product>
   <product ID="402">
-    <name>Pressure Cooker</name>
+    <name>Reflective Safety Vest</name>
     <price>22.99</price>
-    <slug>pressure-cooker</slug>
+    <slug>reflective-safety-vest</slug>
     <quantity>52</quantity>
     <total>1.195,48</total>
   </product>
   <product ID="403">
-    <name>Rechargeable Electric Screwdriver</name>
+    <name>Pressure Cooker</name>
     <price>69.99</price>
-    <slug>rechargeable-electric-screwdriver</slug>
+    <slug>pressure-cooker</slug>
     <quantity>20</quantity>
     <total>1.399,80</total>
   </product>
   <product ID="404">
-    <name>High-Low Hem Tee</name>
+    <name>Rechargeable Electric Screwdriver</name>
     <price>2.49</price>
-    <slug>high-low-hem-tee</slug>
+    <slug>rechargeable-electric-screwdriver</slug>
     <quantity>30</quantity>
     <total>74,70</total>
   </product>
   <product ID="405">
-    <name>Puff Pastry</name>
+    <name>High-Low Hem Tee</name>
     <price>22.99</price>
-    <slug>puff-pastry</slug>
+    <slug>high-low-hem-tee</slug>
     <quantity>6</quantity>
     <total>137,94</total>
   </product>
   <product ID="406">
-    <name>Lightweight Backpacking Tent</name>
+    <name>Puff Pastry</name>
     <price>14.99</price>
-    <slug>lightweight-backpacking-tent</slug>
+    <slug>puff-pastry</slug>
     <quantity>57</quantity>
     <total>854,43</total>
   </product>
   <product ID="407">
-    <name>Sesame Ginger Dressing</name>
+    <name>Lightweight Backpacking Tent</name>
     <price>4.49</price>
-    <slug>sesame-ginger-dressing</slug>
+    <slug>lightweight-backpacking-tent</slug>
     <quantity>81</quantity>
     <total>363,69</total>
   </product>
   <product ID="408">
-    <name>Heart-Shaped Baking Molds</name>
+    <name>Sesame Ginger Dressing</name>
     <price>3.49</price>
-    <slug>heart-shaped-baking-molds</slug>
+    <slug>sesame-ginger-dressing</slug>
     <quantity>56</quantity>
     <total>195,44</total>
   </product>
   <product ID="409">
-    <name>Honey Garlic Shrimp</name>
+    <name>Heart-Shaped Baking Molds</name>
     <price>3.49</price>
-    <slug>honey-garlic-shrimp</slug>
+    <slug>heart-shaped-baking-molds</slug>
     <quantity>36</quantity>
     <total>125,64</total>
   </product>
   <product ID="410">
-    <name>Foam Muscle Roller</name>
+    <name>Honey Garlic Shrimp</name>
     <price>2.5</price>
-    <slug>foam-muscle-roller</slug>
+    <slug>honey-garlic-shrimp</slug>
     <quantity>4</quantity>
     <total>10,00</total>
   </product>
   <product ID="411">
-    <name>Almond Butter</name>
+    <name>Foam Muscle Roller</name>
     <price>5.49</price>
-    <slug>almond-butter</slug>
+    <slug>foam-muscle-roller</slug>
     <quantity>8</quantity>
     <total>43,92</total>
   </product>
   <product ID="412">
-    <name>Mini Hand Gesture Drone</name>
+    <name>Almond Butter</name>
     <price>199.99</price>
-    <slug>mini-hand-gesture-drone</slug>
+    <slug>almond-butter</slug>
     <quantity>14</quantity>
     <total>2.799,86</total>
   </product>
   <product ID="413">
-    <name>Lentil Soup (canned)</name>
+    <name>Mini Hand Gesture Drone</name>
     <price>5.99</price>
-    <slug>lentil-soup-(canned)</slug>
+    <slug>mini-hand-gesture-drone</slug>
     <quantity>48</quantity>
     <total>287,52</total>
   </product>
   <product ID="414">
-    <name>Blackberry Jam</name>
+    <name>Lentil Soup (canned)</name>
     <price>109.99</price>
-    <slug>blackberry-jam</slug>
+    <slug>lentil-soup-canned-</slug>
     <quantity>94</quantity>
     <total>10.339,06</total>
   </product>
   <product ID="415">
-    <name>Homemade Salsa</name>
+    <name>Blackberry Jam</name>
     <price>129.99</price>
-    <slug>homemade-salsa</slug>
+    <slug>blackberry-jam</slug>
     <quantity>1</quantity>
     <total>129,99</total>
   </product>
   <product ID="416">
-    <name>Electric Wax Warmer</name>
+    <name>Homemade Salsa</name>
     <price>17.99</price>
-    <slug>electric-wax-warmer</slug>
+    <slug>homemade-salsa</slug>
     <quantity>23</quantity>
     <total>413,77</total>
   </product>
   <product ID="417">
-    <name>Peach Salsa</name>
+    <name>Electric Wax Warmer</name>
     <price>2.99</price>
-    <slug>peach-salsa</slug>
+    <slug>electric-wax-warmer</slug>
     <quantity>70</quantity>
     <total>209,30</total>
   </product>
   <product ID="418">
-    <name>Ice Cream</name>
+    <name>Peach Salsa</name>
     <price>2.49</price>
-    <slug>ice-cream</slug>
+    <slug>peach-salsa</slug>
     <quantity>18</quantity>
     <total>44,82</total>
   </product>
   <product ID="419">
-    <name>Wireless Induction Charger</name>
+    <name>Ice Cream</name>
     <price>3.99</price>
-    <slug>wireless-induction-charger</slug>
+    <slug>ice-cream</slug>
     <quantity>83</quantity>
     <total>331,17</total>
   </product>
   <product ID="420">
-    <name>Adjustable Kneeling Pad</name>
+    <name>Wireless Induction Charger</name>
     <price>129.99</price>
-    <slug>adjustable-kneeling-pad</slug>
+    <slug>wireless-induction-charger</slug>
     <quantity>22</quantity>
     <total>2.859,78</total>
   </product>
   <product ID="421">
-    <name>Portable Refrigerator Freezer</name>
+    <name>Adjustable Kneeling Pad</name>
     <price>14.99</price>
-    <slug>portable-refrigerator-freezer</slug>
+    <slug>adjustable-kneeling-pad</slug>
     <quantity>22</quantity>
     <total>329,78</total>
   </product>
   <product ID="422">
-    <name>Yoga Wheel</name>
+    <name>Portable Refrigerator Freezer</name>
     <price>5.59</price>
-    <slug>yoga-wheel</slug>
+    <slug>portable-refrigerator-freezer</slug>
     <quantity>42</quantity>
     <total>234,78</total>
   </product>
   <product ID="423">
-    <name>Recipe Book Stand</name>
+    <name>Yoga Wheel</name>
     <price>59.99</price>
-    <slug>recipe-book-stand</slug>
+    <slug>yoga-wheel</slug>
     <quantity>20</quantity>
     <total>1.199,80</total>
   </product>
   <product ID="424">
-    <name>Nut Mix</name>
+    <name>Recipe Book Stand</name>
     <price>5.99</price>
-    <slug>nut-mix</slug>
+    <slug>recipe-book-stand</slug>
     <quantity>38</quantity>
     <total>227,62</total>
   </product>
   <product ID="425">
-    <name>Camping Lantern</name>
+    <name>Nut Mix</name>
     <price>89.99</price>
-    <slug>camping-lantern</slug>
+    <slug>nut-mix</slug>
     <quantity>30</quantity>
     <total>2.699,70</total>
   </product>
   <product ID="426">
-    <name>Lemon Basil Pasta Sauce</name>
+    <name>Camping Lantern</name>
     <price>3.29</price>
-    <slug>lemon-basil-pasta-sauce</slug>
+    <slug>camping-lantern</slug>
     <quantity>18</quantity>
     <total>59,22</total>
   </product>
   <product ID="427">
-    <name>Tailored Blazer</name>
+    <name>Lemon Basil Pasta Sauce</name>
     <price>1.89</price>
-    <slug>tailored-blazer</slug>
+    <slug>lemon-basil-pasta-sauce</slug>
     <quantity>55</quantity>
     <total>103,95</total>
   </product>
   <product ID="428">
-    <name>Vegetarian Stir Fry Sauce</name>
+    <name>Tailored Blazer</name>
     <price>0.99</price>
-    <slug>vegetarian-stir-fry-sauce</slug>
+    <slug>tailored-blazer</slug>
     <quantity>93</quantity>
     <total>92,07</total>
   </product>
   <product ID="429">
-    <name>LED Canopy Lights</name>
+    <name>Vegetarian Stir Fry Sauce</name>
     <price>22.99</price>
-    <slug>led-canopy-lights</slug>
+    <slug>vegetarian-stir-fry-sauce</slug>
     <quantity>50</quantity>
     <total>1.149,50</total>
   </product>
   <product ID="430">
-    <name>Sweet and Sour Sauce</name>
+    <name>LED Canopy Lights</name>
     <price>8.49</price>
-    <slug>sweet-and-sour-sauce</slug>
+    <slug>led-canopy-lights</slug>
     <quantity>88</quantity>
     <total>747,12</total>
   </product>
   <product ID="431">
-    <name>Electric Stool Heater</name>
+    <name>Sweet and Sour Sauce</name>
     <price>24.99</price>
-    <slug>electric-stool-heater</slug>
+    <slug>sweet-and-sour-sauce</slug>
     <quantity>46</quantity>
     <total>1.149,54</total>
   </product>
   <product ID="432">
-    <name>Cranberry Orange Oatmeal</name>
+    <name>Electric Stool Heater</name>
     <price>15.99</price>
-    <slug>cranberry-orange-oatmeal</slug>
+    <slug>electric-stool-heater</slug>
     <quantity>20</quantity>
     <total>319,80</total>
   </product>
   <product ID="433">
-    <name>Ceramic Non-Stick Frying Pan</name>
+    <name>Cranberry Orange Oatmeal</name>
     <price>4.99</price>
-    <slug>ceramic-non-stick-frying-pan</slug>
+    <slug>cranberry-orange-oatmeal</slug>
     <quantity>58</quantity>
     <total>289,42</total>
   </product>
   <product ID="434">
-    <name>Pet Hair Remover</name>
+    <name>Ceramic Non-Stick Frying Pan</name>
     <price>5.99</price>
-    <slug>pet-hair-remover</slug>
+    <slug>ceramic-non-stick-frying-pan</slug>
     <quantity>14</quantity>
     <total>83,86</total>
   </product>
   <product ID="435">
-    <name>Rice Noodles</name>
+    <name>Pet Hair Remover</name>
     <price>14.99</price>
-    <slug>rice-noodles</slug>
+    <slug>pet-hair-remover</slug>
     <quantity>11</quantity>
     <total>164,89</total>
   </product>
   <product ID="436">
-    <name>Savory Oatmeal</name>
+    <name>Rice Noodles</name>
     <price>6.49</price>
-    <slug>savory-oatmeal</slug>
+    <slug>rice-noodles</slug>
     <quantity>64</quantity>
     <total>415,36</total>
   </product>
   <product ID="437">
-    <name>Children's Backpack</name>
+    <name>Savory Oatmeal</name>
     <price>25.99</price>
-    <slug>children's-backpack</slug>
+    <slug>savory-oatmeal</slug>
     <quantity>87</quantity>
     <total>2.261,13</total>
   </product>
   <product ID="438">
-    <name>Cotton Sweatpants</name>
+    <name>Children's Backpack</name>
     <price>25.99</price>
-    <slug>cotton-sweatpants</slug>
+    <slug>children-s-backpack</slug>
     <quantity>79</quantity>
     <total>2.053,21</total>
   </product>
   <product ID="439">
-    <name>Induction Cooktop</name>
+    <name>Cotton Sweatpants</name>
     <price>5.49</price>
-    <slug>induction-cooktop</slug>
+    <slug>cotton-sweatpants</slug>
     <quantity>20</quantity>
     <total>109,80</total>
   </product>
   <product ID="440">
-    <name>Italian Herbal Seasoning</name>
+    <name>Induction Cooktop</name>
     <price>49.99</price>
-    <slug>italian-herbal-seasoning</slug>
+    <slug>induction-cooktop</slug>
     <quantity>4</quantity>
     <total>199,96</total>
   </product>
   <product ID="441">
-    <name>Wooden Kitchen Utensil Set</name>
+    <name>Italian Herbal Seasoning</name>
     <price>29.99</price>
-    <slug>wooden-kitchen-utensil-set</slug>
+    <slug>italian-herbal-seasoning</slug>
     <quantity>62</quantity>
     <total>1.859,38</total>
   </product>
   <product ID="442">
-    <name>Honey Sesame Cashews</name>
+    <name>Wooden Kitchen Utensil Set</name>
     <price>4.19</price>
-    <slug>honey-sesame-cashews</slug>
+    <slug>wooden-kitchen-utensil-set</slug>
     <quantity>45</quantity>
     <total>188,55</total>
   </product>
   <product ID="443">
-    <name>Reusable Coffee Filter</name>
+    <name>Honey Sesame Cashews</name>
     <price>1.79</price>
-    <slug>reusable-coffee-filter</slug>
+    <slug>honey-sesame-cashews</slug>
     <quantity>65</quantity>
     <total>116,35</total>
   </product>
   <product ID="444">
-    <name>Kids' Learning Tablet</name>
+    <name>Reusable Coffee Filter</name>
     <price>5.49</price>
-    <slug>kids'-learning-tablet</slug>
+    <slug>reusable-coffee-filter</slug>
     <quantity>59</quantity>
     <total>323,91</total>
   </product>
   <product ID="445">
-    <name>Raspberry Lemonade Mix</name>
+    <name>Kids' Learning Tablet</name>
     <price>3.79</price>
-    <slug>raspberry-lemonade-mix</slug>
+    <slug>kids-learning-tablet</slug>
     <quantity>66</quantity>
     <total>250,14</total>
   </product>
   <product ID="446">
-    <name>Roasted Garlic</name>
+    <name>Raspberry Lemonade Mix</name>
     <price>5.49</price>
-    <slug>roasted-garlic</slug>
+    <slug>raspberry-lemonade-mix</slug>
     <quantity>86</quantity>
     <total>472,14</total>
   </product>
   <product ID="447">
-    <name>Orange Ginger Vinaigrette</name>
+    <name>Roasted Garlic</name>
     <price>24.99</price>
-    <slug>orange-ginger-vinaigrette</slug>
+    <slug>roasted-garlic</slug>
     <quantity>75</quantity>
     <total>1.874,25</total>
   </product>
   <product ID="448">
-    <name>Siphon Coffee Maker</name>
+    <name>Orange Ginger Vinaigrette</name>
     <price>3.29</price>
-    <slug>siphon-coffee-maker</slug>
+    <slug>orange-ginger-vinaigrette</slug>
     <quantity>39</quantity>
     <total>128,31</total>
   </product>
   <product ID="449">
-    <name>Portable Leaf Blower</name>
+    <name>Siphon Coffee Maker</name>
     <price>49.99</price>
-    <slug>portable-leaf-blower</slug>
+    <slug>siphon-coffee-maker</slug>
     <quantity>18</quantity>
     <total>899,82</total>
   </product>
   <product ID="450">
-    <name>Bamboo Bathtub Caddy</name>
+    <name>Portable Leaf Blower</name>
     <price>39.99</price>
-    <slug>bamboo-bathtub-caddy</slug>
+    <slug>portable-leaf-blower</slug>
     <quantity>65</quantity>
     <total>2.599,35</total>
   </product>
   <product ID="451">
-    <name>Ice Cream</name>
+    <name>Bamboo Bathtub Caddy</name>
     <price>3.99</price>
-    <slug>ice-cream</slug>
+    <slug>bamboo-bathtub-caddy</slug>
     <quantity>76</quantity>
     <total>303,24</total>
   </product>
   <product ID="452">
-    <name>Beef Stew Meat</name>
+    <name>Ice Cream</name>
     <price>59.99</price>
-    <slug>beef-stew-meat</slug>
+    <slug>ice-cream</slug>
     <quantity>60</quantity>
     <total>3.599,40</total>
   </product>
   <product ID="453">
-    <name>Peach Green Tea</name>
+    <name>Beef Stew Meat</name>
     <price>34.99</price>
-    <slug>peach-green-tea</slug>
+    <slug>beef-stew-meat</slug>
     <quantity>55</quantity>
     <total>1.924,45</total>
   </product>
   <product ID="454">
-    <name>Cranberry Citrus Sauce</name>
+    <name>Peach Green Tea</name>
     <price>5.99</price>
-    <slug>cranberry-citrus-sauce</slug>
+    <slug>peach-green-tea</slug>
     <quantity>90</quantity>
     <total>539,10</total>
   </product>
   <product ID="455">
-    <name>Spicy Thai Coconut Soup</name>
+    <name>Cranberry Citrus Sauce</name>
     <price>39.99</price>
-    <slug>spicy-thai-coconut-soup</slug>
+    <slug>cranberry-citrus-sauce</slug>
     <quantity>29</quantity>
     <total>1.159,71</total>
   </product>
   <product ID="456">
-    <name>Vegan Caesar Dressing</name>
+    <name>Spicy Thai Coconut Soup</name>
     <price>5.89</price>
-    <slug>vegan-caesar-dressing</slug>
+    <slug>spicy-thai-coconut-soup</slug>
     <quantity>56</quantity>
     <total>329,84</total>
   </product>
   <product ID="457">
-    <name>A-Line Skirt</name>
+    <name>Vegan Caesar Dressing</name>
     <price>39.99</price>
-    <slug>a-line-skirt</slug>
+    <slug>vegan-caesar-dressing</slug>
     <quantity>11</quantity>
     <total>439,89</total>
   </product>
   <product ID="458">
-    <name>Peanut Butter Chocolate Chip Bars</name>
+    <name>A-Line Skirt</name>
     <price>24.99</price>
-    <slug>peanut-butter-chocolate-chip-bars</slug>
+    <slug>a-line-skirt</slug>
     <quantity>10</quantity>
     <total>249,90</total>
   </product>
   <product ID="459">
-    <name>Mediterranean Couscous</name>
+    <name>Peanut Butter Chocolate Chip Bars</name>
     <price>2.99</price>
-    <slug>mediterranean-couscous</slug>
+    <slug>peanut-butter-chocolate-chip-bars</slug>
     <quantity>65</quantity>
     <total>194,35</total>
   </product>
   <product ID="460">
-    <name>Dark Chocolate Covered Pretzels</name>
+    <name>Mediterranean Couscous</name>
     <price>5.99</price>
-    <slug>dark-chocolate-covered-pretzels</slug>
+    <slug>mediterranean-couscous</slug>
     <quantity>20</quantity>
     <total>119,80</total>
   </product>
   <product ID="461">
-    <name>Organic Black Bean Burger</name>
+    <name>Dark Chocolate Covered Pretzels</name>
     <price>1.39</price>
-    <slug>organic-black-bean-burger</slug>
+    <slug>dark-chocolate-covered-pretzels</slug>
     <quantity>17</quantity>
     <total>23,63</total>
   </product>
   <product ID="462">
-    <name>Mechanical Pencil Set</name>
+    <name>Organic Black Bean Burger</name>
     <price>44.99</price>
-    <slug>mechanical-pencil-set</slug>
+    <slug>organic-black-bean-burger</slug>
     <quantity>13</quantity>
     <total>584,87</total>
   </product>
   <product ID="463">
-    <name>Pet Water Bottle</name>
+    <name>Mechanical Pencil Set</name>
     <price>3.29</price>
-    <slug>pet-water-bottle</slug>
+    <slug>mechanical-pencil-set</slug>
     <quantity>100</quantity>
     <total>329,00</total>
   </product>
   <product ID="464">
-    <name>Bamboo Cutting Board</name>
+    <name>Pet Water Bottle</name>
     <price>19.99</price>
-    <slug>bamboo-cutting-board</slug>
+    <slug>pet-water-bottle</slug>
     <quantity>5</quantity>
     <total>99,95</total>
   </product>
   <product ID="465">
-    <name>Kids' Art Easel</name>
+    <name>Bamboo Cutting Board</name>
     <price>4.29</price>
-    <slug>kids'-art-easel</slug>
+    <slug>bamboo-cutting-board</slug>
     <quantity>84</quantity>
     <total>360,36</total>
   </product>
   <product ID="466">
-    <name>Stainless Steel Travel Mug</name>
+    <name>Kids' Art Easel</name>
     <price>49.99</price>
-    <slug>stainless-steel-travel-mug</slug>
+    <slug>kids-art-easel</slug>
     <quantity>79</quantity>
     <total>3.949,21</total>
   </product>
   <product ID="467">
-    <name>Vegetable Spring Rolls</name>
+    <name>Stainless Steel Travel Mug</name>
     <price>7.99</price>
-    <slug>vegetable-spring-rolls</slug>
+    <slug>stainless-steel-travel-mug</slug>
     <quantity>58</quantity>
     <total>463,42</total>
   </product>
   <product ID="468">
-    <name>Sporty Leggings</name>
+    <name>Vegetable Spring Rolls</name>
     <price>89.99</price>
-    <slug>sporty-leggings</slug>
+    <slug>vegetable-spring-rolls</slug>
     <quantity>25</quantity>
     <total>2.249,75</total>
   </product>
   <product ID="469">
-    <name>Dried Mango Slices</name>
+    <name>Sporty Leggings</name>
     <price>25.99</price>
-    <slug>dried-mango-slices</slug>
+    <slug>sporty-leggings</slug>
     <quantity>78</quantity>
     <total>2.027,22</total>
   </product>
   <product ID="470">
-    <name>Honey Lemon Tea</name>
+    <name>Dried Mango Slices</name>
     <price>4.99</price>
-    <slug>honey-lemon-tea</slug>
+    <slug>dried-mango-slices</slug>
     <quantity>53</quantity>
     <total>264,47</total>
   </product>
   <product ID="471">
-    <name>Over-The-Door Shoe Organizer</name>
+    <name>Honey Lemon Tea</name>
     <price>4.99</price>
-    <slug>over-the-door-shoe-organizer</slug>
+    <slug>honey-lemon-tea</slug>
     <quantity>83</quantity>
     <total>414,17</total>
   </product>
   <product ID="472">
-    <name>Digital Voice Recorder</name>
+    <name>Over-The-Door Shoe Organizer</name>
     <price>49.99</price>
-    <slug>digital-voice-recorder</slug>
+    <slug>over-the-door-shoe-organizer</slug>
     <quantity>7</quantity>
     <total>349,93</total>
   </product>
   <product ID="473">
-    <name>Microfiber Cleaning Cloth Set</name>
+    <name>Digital Voice Recorder</name>
     <price>39.99</price>
-    <slug>microfiber-cleaning-cloth-set</slug>
+    <slug>digital-voice-recorder</slug>
     <quantity>20</quantity>
     <total>799,80</total>
   </product>
   <product ID="474">
-    <name>LED Christmas Lights</name>
+    <name>Microfiber Cleaning Cloth Set</name>
     <price>15.99</price>
-    <slug>led-christmas-lights</slug>
+    <slug>microfiber-cleaning-cloth-set</slug>
     <quantity>69</quantity>
     <total>1.103,31</total>
   </product>
   <product ID="475">
-    <name>Tomatillo Salsa</name>
+    <name>LED Christmas Lights</name>
     <price>34.99</price>
-    <slug>tomatillo-salsa</slug>
+    <slug>led-christmas-lights</slug>
     <quantity>22</quantity>
     <total>769,78</total>
   </product>
   <product ID="476">
-    <name>Smartphone Tripod with Bluetooth Remote</name>
+    <name>Tomatillo Salsa</name>
     <price>3.29</price>
-    <slug>smartphone-tripod-with-bluetooth-remote</slug>
+    <slug>tomatillo-salsa</slug>
     <quantity>39</quantity>
     <total>128,31</total>
   </product>
   <product ID="477">
-    <name>Savory Oatmeal Cups</name>
+    <name>Smartphone Tripod with Bluetooth Remote</name>
     <price>1.99</price>
-    <slug>savory-oatmeal-cups</slug>
+    <slug>smartphone-tripod-with-bluetooth-remote</slug>
     <quantity>46</quantity>
     <total>91,54</total>
   </product>
   <product ID="478">
-    <name>Smart WiFi Plug</name>
+    <name>Savory Oatmeal Cups</name>
     <price>3.49</price>
-    <slug>smart-wifi-plug</slug>
+    <slug>savory-oatmeal-cups</slug>
     <quantity>10</quantity>
     <total>34,90</total>
   </product>
   <product ID="479">
-    <name>Portable Bluetooth Keyboard</name>
+    <name>Smart WiFi Plug</name>
     <price>39.99</price>
-    <slug>portable-bluetooth-keyboard</slug>
+    <slug>smart-wifi-plug</slug>
     <quantity>34</quantity>
     <total>1.359,66</total>
   </product>
   <product ID="480">
-    <name>Kale and Quinoa Salad</name>
+    <name>Portable Bluetooth Keyboard</name>
     <price>2.99</price>
-    <slug>kale-and-quinoa-salad</slug>
+    <slug>portable-bluetooth-keyboard</slug>
     <quantity>11</quantity>
     <total>32,89</total>
   </product>
   <product ID="481">
-    <name>Portable USB-C Monitor</name>
+    <name>Kale and Quinoa Salad</name>
     <price>19.99</price>
-    <slug>portable-usb-c-monitor</slug>
+    <slug>kale-and-quinoa-salad</slug>
     <quantity>62</quantity>
     <total>1.239,38</total>
   </product>
   <product ID="482">
-    <name>Heated Throw Blanket</name>
+    <name>Portable USB-C Monitor</name>
     <price>19.99</price>
-    <slug>heated-throw-blanket</slug>
+    <slug>portable-usb-c-monitor</slug>
     <quantity>39</quantity>
     <total>779,61</total>
   </product>
   <product ID="483">
-    <name>Cocktail Shaker Set</name>
+    <name>Heated Throw Blanket</name>
     <price>5.99</price>
-    <slug>cocktail-shaker-set</slug>
+    <slug>heated-throw-blanket</slug>
     <quantity>18</quantity>
     <total>107,82</total>
   </product>
   <product ID="484">
-    <name>Ginger Turmeric Tea</name>
+    <name>Cocktail Shaker Set</name>
     <price>44.99</price>
-    <slug>ginger-turmeric-tea</slug>
+    <slug>cocktail-shaker-set</slug>
     <quantity>40</quantity>
     <total>1.799,60</total>
   </product>
   <product ID="485">
-    <name>Mechanical Keyboard</name>
+    <name>Ginger Turmeric Tea</name>
     <price>12.99</price>
-    <slug>mechanical-keyboard</slug>
+    <slug>ginger-turmeric-tea</slug>
     <quantity>34</quantity>
     <total>441,66</total>
   </product>
   <product ID="486">
-    <name>Bluetooth Sleep Headphones</name>
+    <name>Mechanical Keyboard</name>
     <price>5.79</price>
-    <slug>bluetooth-sleep-headphones</slug>
+    <slug>mechanical-keyboard</slug>
     <quantity>43</quantity>
     <total>248,97</total>
   </product>
   <product ID="487">
-    <name>Organic Tomato Soup</name>
+    <name>Bluetooth Sleep Headphones</name>
     <price>12.99</price>
-    <slug>organic-tomato-soup</slug>
+    <slug>bluetooth-sleep-headphones</slug>
     <quantity>16</quantity>
     <total>207,84</total>
   </product>
   <product ID="488">
-    <name>Bamboo Toothbrush Holder</name>
+    <name>Organic Tomato Soup</name>
     <price>19.99</price>
-    <slug>bamboo-toothbrush-holder</slug>
+    <slug>organic-tomato-soup</slug>
     <quantity>5</quantity>
     <total>99,95</total>
   </product>
   <product ID="489">
-    <name>Miso Soup Mix</name>
+    <name>Bamboo Toothbrush Holder</name>
     <price>29.99</price>
-    <slug>miso-soup-mix</slug>
+    <slug>bamboo-toothbrush-holder</slug>
     <quantity>83</quantity>
     <total>2.489,17</total>
   </product>
   <product ID="490">
-    <name>Cinnamon Raisin Bread</name>
+    <name>Miso Soup Mix</name>
     <price>199.99</price>
-    <slug>cinnamon-raisin-bread</slug>
+    <slug>miso-soup-mix</slug>
     <quantity>39</quantity>
     <total>7.799,61</total>
   </product>
   <product ID="491">
-    <name>Sketchbook</name>
+    <name>Cinnamon Raisin Bread</name>
     <price>3.29</price>
-    <slug>sketchbook</slug>
+    <slug>cinnamon-raisin-bread</slug>
     <quantity>57</quantity>
     <total>187,53</total>
   </product>
   <product ID="492">
-    <name>Kale Caesar Salad Kit</name>
+    <name>Sketchbook</name>
     <price>79.99</price>
-    <slug>kale-caesar-salad-kit</slug>
+    <slug>sketchbook</slug>
     <quantity>10</quantity>
     <total>799,90</total>
   </product>
   <product ID="493">
-    <name>Classic Minestrone Soup</name>
+    <name>Kale Caesar Salad Kit</name>
     <price>19.99</price>
-    <slug>classic-minestrone-soup</slug>
+    <slug>kale-caesar-salad-kit</slug>
     <quantity>96</quantity>
     <total>1.919,04</total>
   </product>
   <product ID="494">
-    <name>Cucumber Relish</name>
+    <name>Classic Minestrone Soup</name>
     <price>2.99</price>
-    <slug>cucumber-relish</slug>
+    <slug>classic-minestrone-soup</slug>
     <quantity>29</quantity>
     <total>86,71</total>
   </product>
   <product ID="495">
-    <name>Kids' Art Supplies Kit</name>
+    <name>Cucumber Relish</name>
     <price>4.99</price>
-    <slug>kids'-art-supplies-kit</slug>
+    <slug>cucumber-relish</slug>
     <quantity>92</quantity>
     <total>459,08</total>
   </product>
   <product ID="496">
-    <name>Hummus Trio Pack</name>
+    <name>Kids' Art Supplies Kit</name>
     <price>7.99</price>
-    <slug>hummus-trio-pack</slug>
+    <slug>kids-art-supplies-kit</slug>
     <quantity>37</quantity>
     <total>295,63</total>
   </product>
   <product ID="497">
-    <name>Almond Flour</name>
+    <name>Hummus Trio Pack</name>
     <price>9.99</price>
-    <slug>almond-flour</slug>
+    <slug>hummus-trio-pack</slug>
     <quantity>75</quantity>
     <total>749,25</total>
   </product>
   <product ID="498">
-    <name>Sesame Garlic Stir-Fry Sauce</name>
+    <name>Almond Flour</name>
     <price>2.49</price>
-    <slug>sesame-garlic-stir-fry-sauce</slug>
+    <slug>almond-flour</slug>
     <quantity>53</quantity>
     <total>131,97</total>
   </product>
   <product ID="499">
-    <name>Biodegradable Phone Case</name>
+    <name>Sesame Garlic Stir-Fry Sauce</name>
     <price>89.99</price>
-    <slug>biodegradable-phone-case</slug>
+    <slug>sesame-garlic-stir-fry-sauce</slug>
     <quantity>87</quantity>
     <total>7.829,13</total>
   </product>
-  <total_estoque>R$99.493,00</total_estoque>
+  <total_estoque>R$ 803.937,21</total_estoque>
 </relatorio>
