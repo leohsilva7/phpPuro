@@ -2,11 +2,11 @@
 declare(strict_types=1);
 
 const HOST = 'localhost';
-const USERNAME = 'competidor';
-const PASSWORD = 'senaisp';
-const DB = 'php_puro';
+const USERNAME = 'root';
+const PASSWORD = 'root';
+const DB = 'read_api';
 
-$con = new mysqli(HOST, USERNAME, PASSWORD, DB, 3306);
+$con = new mysqli(HOST, USERNAME, PASSWORD, DB, 3307);
 
 if ($con->connect_error) {
     die("Erro de Conexão" . $con->connect_error);

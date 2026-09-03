@@ -1,0 +1,12 @@
+[
+  {
+    "name": "test",
+    "email": "user@example.com",
+    "phone_number": "123"
+  },
+  {
+    "name": "eu",
+    "email": "asdf@gmail.com",
+    "phone_number": "wadfawef"
+  }
+]

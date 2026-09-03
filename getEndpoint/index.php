@@ -3,7 +3,7 @@ declare(strict_types=1);
 header('Content-Type: application/json; charset=utf-8');
 require_once __DIR__ . '/connection.php';
 
-$sql = 'SELECT id, first_name, email FROM users ORDER BY first_name limit 10';
+$sql = 'SELECT id, name, email FROM users ORDER BY id limit 1000';
 
 $result = $con->query($sql);
 $users = $result->fetch_all(MYSQLI_ASSOC);

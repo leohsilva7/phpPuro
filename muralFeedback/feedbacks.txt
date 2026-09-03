@@ -1,72 +1,7 @@
 [
     {
-        "name": "rth",
-        "grade": "5",
-        "comment": "ergerg"
-    },
-    {
-        "name": "wef",
-        "grade": "2",
-        "comment": "erg"
-    },
-    {
-        "name": "erg3",
-        "grade": "3",
-        "comment": "erg"
-    },
-    {
-        "name": "rth",
-        "grade": "5",
-        "comment": "ergsegr"
-    },
-    {
-        "name": "sdfgsdfg",
-        "grade": "5",
-        "comment": "ergsegr"
-    },
-    {
-        "name": "rth325t",
-        "grade": "1",
-        "comment": "ergerg"
-    },
-    {
-        "name": "Eu",
-        "grade": "3",
-        "comment": "sdfgsdfg"
-    },
-    {
-        "name": "waefwef",
+        "name": "erg",
         "grade": "4",
-        "comment": "asewhfjwebf"
-    },
-    {
-        "name": "waefwef",
-        "grade": "2",
-        "comment": "asewhfjwebf"
-    },
-    {
-        "name": "waefwef",
-        "grade": "5",
-        "comment": "asewhfjwebf"
-    },
-    {
-        "name": "waefwef",
-        "grade": "5",
-        "comment": "asewhfjwebf"
-    },
-    {
-        "name": "waefwef",
-        "grade": "5",
-        "comment": "asewhfjwebf"
-    },
-    {
-        "name": "wef",
-        "grade": "2",
-        "comment": "gweg"
-    },
-    {
-        "name": "sdf",
-        "grade": "3",
-        "comment": "ewf"
+        "comment": "sgberg"
     }
 ]
